@@ -1,0 +1,214 @@
+{
+  "name": "property.nexus",
+  "tagline": "A Nexus for Intelligent Property",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "description": "Read-only JSON index of open data sources on property: land, housing, commercial buildings, motor vehicles and other things people own, by identifiers, ownership, stock, value, rules and risk. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "australia",
+      "name": "Australia",
+      "count": 102,
+      "page": "https://property.nexus/australia/",
+      "sources": "https://property.nexus/api/australia/sources.json",
+      "apis": "https://property.nexus/api/australia/apis.json",
+      "classes": [
+        {
+          "id": "housing",
+          "name": "Housing",
+          "count": 62,
+          "url": "https://property.nexus/api/australia/classes/housing.json"
+        },
+        {
+          "id": "commercial",
+          "name": "Commercial & industrial buildings",
+          "count": 51,
+          "url": "https://property.nexus/api/australia/classes/commercial.json"
+        },
+        {
+          "id": "land",
+          "name": "Land & parcels",
+          "count": 37,
+          "url": "https://property.nexus/api/australia/classes/land.json"
+        },
+        {
+          "id": "vehicles",
+          "name": "Motor vehicles",
+          "count": 26,
+          "url": "https://property.nexus/api/australia/classes/vehicles.json"
+        },
+        {
+          "id": "other",
+          "name": "Vessels, aircraft & other goods",
+          "count": 4,
+          "url": "https://property.nexus/api/australia/classes/other.json"
+        },
+        {
+          "id": "all",
+          "name": "All property",
+          "count": 6,
+          "url": "https://property.nexus/api/australia/classes/all.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "identity",
+          "name": "Addresses, parcels & identifiers",
+          "count": 19,
+          "url": "https://property.nexus/api/australia/domains/identity.json"
+        },
+        {
+          "id": "ownership",
+          "name": "Titles, owners & interests",
+          "count": 13,
+          "url": "https://property.nexus/api/australia/domains/ownership.json"
+        },
+        {
+          "id": "stock",
+          "name": "Stock & characteristics",
+          "count": 19,
+          "url": "https://property.nexus/api/australia/domains/stock.json"
+        },
+        {
+          "id": "value",
+          "name": "Sales, values & rents",
+          "count": 18,
+          "url": "https://property.nexus/api/australia/domains/value.json"
+        },
+        {
+          "id": "rules",
+          "name": "Planning, approvals & standards",
+          "count": 10,
+          "url": "https://property.nexus/api/australia/domains/rules.json"
+        },
+        {
+          "id": "risk",
+          "name": "Hazard, safety & loss",
+          "count": 23,
+          "url": "https://property.nexus/api/australia/domains/risk.json"
+        }
+      ],
+      "publisher_types": [
+        {
+          "id": "government",
+          "name": "National government",
+          "count": 44,
+          "url": "https://property.nexus/api/australia/publishers/government.json"
+        },
+        {
+          "id": "regulator",
+          "name": "Regulators",
+          "count": 8,
+          "url": "https://property.nexus/api/australia/publishers/regulator.json"
+        },
+        {
+          "id": "state",
+          "name": "States & territories",
+          "count": 34,
+          "url": "https://property.nexus/api/australia/publishers/state.json"
+        },
+        {
+          "id": "local",
+          "name": "Local councils",
+          "count": 2,
+          "url": "https://property.nexus/api/australia/publishers/local.json"
+        },
+        {
+          "id": "industry",
+          "name": "Industry & operators",
+          "count": 7,
+          "url": "https://property.nexus/api/australia/publishers/industry.json"
+        },
+        {
+          "id": "research",
+          "name": "Research & open projects",
+          "count": 2,
+          "url": "https://property.nexus/api/australia/publishers/research.json"
+        },
+        {
+          "id": "international",
+          "name": "International & overseas",
+          "count": 5,
+          "url": "https://property.nexus/api/australia/publishers/international.json"
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "name": "dSociety.io",
+      "url": "https://dsociety.io/"
+    },
+    {
+      "name": "intelligent.nexus",
+      "url": "https://intelligent.nexus/"
+    },
+    {
+      "name": "government.nexus",
+      "url": "https://government.nexus/"
+    },
+    {
+      "name": "housing.nexus",
+      "url": "https://housing.nexus/"
+    },
+    {
+      "name": "standards.nexus",
+      "url": "https://standards.nexus/"
+    },
+    {
+      "name": "legal.nexus",
+      "url": "https://legal.nexus/"
+    },
+    {
+      "name": "banking.nexus",
+      "url": "https://banking.nexus/"
+    },
+    {
+      "name": "financial.nexus",
+      "url": "https://financial.nexus/"
+    },
+    {
+      "name": "healthcare.nexus",
+      "url": "https://healthcare.nexus/"
+    },
+    {
+      "name": "engineering.nexus",
+      "url": "https://engineering.nexus/"
+    },
+    {
+      "name": "agriculture.nexus",
+      "url": "https://agriculture.nexus/"
+    },
+    {
+      "name": "supply.nexus",
+      "url": "https://supply.nexus/"
+    },
+    {
+      "name": "octonomous.nexus",
+      "url": "https://octonomous.nexus/"
+    }
+  ],
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "lower-case ISO 3166 code of the publisher's country or state (au, au-nsw, us), or int for international bodies and projects",
+    "located_in": "the parent country of a state or territory, else null",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "Portal|API|Download|Dashboard|Search|Report|Registered",
+    "standards": "interface or data standards, e.g. SDMX, REST, WMS, WFS, ArcGIS REST",
+    "key_required": "true if a key, account, subscription or request is needed, false if the publisher says none is, null where it depends on the route or the publisher does not say",
+    "checked": "ISO date the source was last confirmed against the publisher, null if it could not be confirmed",
+    "description": "one or two sentence summary",
+    "publisher_type": "government|regulator|state|local|industry|research|international",
+    "classes": "kinds of property the source covers: housing|commercial|land|vehicles|other, or all for sources that cover every kind",
+    "updates": "how often the publisher updates it, in words",
+    "cadence": "monthly-or-faster|quarterly|annual|less-often|unstated",
+    "grain": "finest breakdown offered, such as per property, per vehicle, postcode or state",
+    "formats": "file formats or interface",
+    "licence": "licence as the publisher states it, or a pointer to its terms",
+    "status": "null if current, else stale|ended|not-open",
+    "note": "a caveat worth knowing, or null"
+  }
+}

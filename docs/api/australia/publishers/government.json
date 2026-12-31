@@ -1,0 +1,1247 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "publisher_type": {
+    "id": "government",
+    "name": "National government"
+  },
+  "count": 44,
+  "sources": [
+    {
+      "id": "geoscape-g-naf",
+      "name": "Geocoded National Address File (G-NAF)",
+      "custodian": "Geoscape Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "About 15.7 million Australian addresses, each with a latitude and longitude, built by Geoscape Australia and published on data.gov.au by the Department of Industry, Science and Resources.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Per address",
+      "formats": "Multi-table text files (about 5 GB unpacked); a single-table G-NAF Core",
+      "licence": "CC BY 4.0 with one added restriction, on use for sending mail",
+      "status": null,
+      "note": "The copy of the page read showed the February 2025 release. Check the page for the current quarter."
+    },
+    {
+      "id": "geoscape-buildings",
+      "name": "Geoscape Buildings",
+      "custodian": "Geoscape Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://geoscape.com.au/data/buildings/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "A national layer of building outlines linked to G-NAF addresses, with optional packs for floor height, roof condition, solar panels and swimming pools. The page sends buyers to a sales team.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated; maintained from satellite and aerial imagery",
+      "cadence": "unstated",
+      "grain": "Per building",
+      "formats": "Licensed data delivery",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "Geoscape is a company owned by the Australian, state and territory governments, from general knowledge. It gives addresses away and sells buildings."
+    },
+    {
+      "id": "ga-digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A national map platform that brings together location data from across government, to view or to call as web services.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "unstated",
+      "grain": "Varies by dataset",
+      "formats": "Web maps and web services",
+      "licence": "Varies by dataset",
+      "status": null,
+      "note": "The page loads by script and gave the reader only its one-line description. That it carries address, boundary, land use and hazard layers is from general knowledge."
+    },
+    {
+      "id": "abs-mesh-blocks",
+      "name": "ASGS Mesh Blocks",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3/jul2021-jun2026/main-structure-and-greater-capital-city-statistical-areas/mesh-blocks",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The smallest areas in the national statistical geography, each given one main land use: residential, commercial, industrial, parkland, education, hospital or medical, transport, primary production, water or other. Edition 3 has 368,286.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Every five years, with the Census",
+      "cadence": "less-often",
+      "grain": "Per Mesh Block, about 30 to 60 dwellings",
+      "formats": "Digital boundary files and allocation tables",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "This page describes Edition 3, for July 2021 to June 2026. Edition 4, for July 2026 to June 2031, was first released on 22 July 2026 and has its own pages."
+    },
+    {
+      "id": "infra-register-of-approved-vehicles",
+      "name": "Register of Approved Vehicles",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/rvs/rav",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "An online, publicly searchable database of road vehicles that meet the Road Vehicle Standards Act 2018 and are approved for the Australian market. The Act took effect on 1 July 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As vehicles are entered",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The pages read do not say which fields can be searched. BITRE publishes monthly counts of entries, listed under Stock."
+    },
+    {
+      "id": "austroads-nevdis",
+      "name": "NEVDIS",
+      "custodian": "Austroads",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://austroads.gov.au/drivers-and-vehicles/nevdis",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "The national exchange of vehicle and driver licence records between the eight state and territory road agencies, built on one vehicle, one VIN. It feeds provenance checks, insurance underwriting and recalls. The public reaches it only through a PPSR search.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Closed exchange",
+      "licence": "Not open; supplied to road agencies and other organisations",
+      "status": "not-open",
+      "note": "Austroads publishes no statistics or open data from it. BITRE's yearly vehicle counts are drawn from NEVDIS."
+    },
+    {
+      "id": "ato-register-of-foreign-ownership",
+      "name": "Register of Foreign Ownership of Australian Assets",
+      "custodian": "Australian Taxation Office",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/foreign-resident-investments/foreign-investment-in-australia/register-of-foreign-ownership-of-australian-assets/register-of-foreign-ownership-of-australian-assets-reports",
+      "access": [
+        "Report",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Yearly statistics on land and other assets registered as held by foreign persons. The register began on 1 July 2023 and took in the earlier registers of residential land, agricultural land and water.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Annual, as at 30 June",
+      "cadence": "annual",
+      "grain": "National and state totals",
+      "formats": "Web report; data files on data.gov.au",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The 2024–25 report was published in March 2026. The ATO says the residential figures are registrations since 1 July 2016 and not a full stocktake, and that there is no national figure for all commercial land to set its numbers against."
+    },
+    {
+      "id": "treasury-foreign-investment-reports",
+      "name": "Quarterly reports on foreign investment",
+      "custodian": "The Treasury",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://foreigninvestment.gov.au/news-and-reports/reports-and-publications",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Reports on the foreign investment proposals decided each quarter.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "National, by sector",
+      "formats": "Report documents",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The latest report listed in the copy read covered January to March 2026 and was dated 29 May 2026. The page lists the reports but not their contents; that they count residential and commercial real estate approvals is from general knowledge."
+    },
+    {
+      "id": "finance-commonwealth-owned-land",
+      "name": "Commonwealth Owned Land",
+      "custodian": "Department of Finance",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://data.gov.au/data/dataset/commonwealth-owned-land-2025",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Land owned by non-corporate Commonwealth entities, drawn from the Australian Government Property Register as at 30 June 2025.",
+      "publisher_type": "government",
+      "classes": [
+        "land",
+        "commercial"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "Per property",
+      "formats": "CSV",
+      "licence": "CC BY 2.5 AU",
+      "status": null,
+      "note": "It leaves out land owned by corporate Commonwealth entities and Commonwealth companies, and some records are excluded. Leased office space is collected in the same register, but the page read names no public file for it."
+    },
+    {
+      "id": "nntt-spatial-data",
+      "name": "Native title spatial data",
+      "custodian": "National Native Title Tribunal",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.nntt.gov.au/assistance/geospatial/spatial-data",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Boundaries of native title applications, registered claims, determinations and outcomes, Indigenous land use agreements, representative body areas and future act notices.",
+      "publisher_type": "government",
+      "classes": [
+        "land"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application, determination or agreement",
+      "formats": "Shapefile, file geodatabase, Esri REST services",
+      "licence": "Reuse permitted with attribution to the NNTT",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ato-taxation-statistics",
+      "name": "Taxation statistics",
+      "custodian": "Australian Taxation Office",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.ato.gov.au/about-ato/research-and-statistics/in-detail/taxation-statistics/taxation-statistics-2023-24",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Yearly tables from tax returns. For property the useful part is the rental income and deductions that individuals declare, which shows how many people hold rental property and what it earns and costs them.",
+      "publisher_type": "government",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National and state; some tables by postcode",
+      "formats": "Spreadsheets; earlier years on data.gov.au",
+      "licence": "Free to copy and adapt, without suggesting ATO endorsement",
+      "status": null,
+      "note": "The 2023–24 edition was published on 17 June 2026. The pages read do not list the tables, so the rental property detail is from general knowledge."
+    },
+    {
+      "id": "abs-census",
+      "name": "Census of Population and Housing",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/census/find-census-data",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Counts every dwelling and household: the structure of the dwelling, bedrooms, tenure, rent and mortgage payments, and the number of motor vehicles kept at each home.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Every five years",
+      "cadence": "less-often",
+      "grain": "Down to SA1",
+      "formats": "TableBuilder, DataPacks, GeoPackages, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The latest data on the page is from 2021. A Census was due in August 2026; the page read, dated May 2025, does not mention its data. The list of topics is from general knowledge."
+    },
+    {
+      "id": "abs-mesh-block-counts",
+      "name": "Mesh Block Counts",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/census/guide-census-data/mesh-block-counts/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The usual resident population and the number of dwellings in each of 368,286 Mesh Blocks at the 2021 Census. Joined to the land use given to each Mesh Block, it places dwellings to within a few dozen homes.",
+      "publisher_type": "government",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Every five years",
+      "cadence": "less-often",
+      "grain": "Per Mesh Block",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Released 28 June 2022."
+    },
+    {
+      "id": "abs-estimated-dwelling-stock",
+      "name": "Estimated Dwelling Stock",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/estimated-dwelling-stock/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Dwelling stock, additions and removals each quarter from June 2016 to June 2022, by SA2, with the type of building at state level.",
+      "publisher_type": "government",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Quarterly until June 2022; nothing since",
+      "cadence": "quarterly",
+      "grain": "SA2",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": "stale",
+      "note": "The ABS says ongoing estimates are not currently funded and gives the next release as unknown."
+    },
+    {
+      "id": "abs-building-activity",
+      "name": "Building Activity",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Dwellings commenced, under construction and completed, and the value of work done on new homes, alterations and non-residential building.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State; some series by capital city; building type down to the storeys of an apartment block",
+      "formats": "XLSX, XLSB, CSV, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "June quarter 2026 was released on 7 October 2026. September quarter is due on 13 January 2027."
+    },
+    {
+      "id": "abs-building-approvals",
+      "name": "Building Approvals",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Dwellings approved each month, and the value of residential and non-residential building approved, by type of building.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "State on the page; smaller areas in the downloads",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "October 2026 was the latest month. The reader cut the page short; that the downloads go to local government area is from general knowledge."
+    },
+    {
+      "id": "abs-national-land-account",
+      "name": "National Land Account, Experimental Estimates",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/environment/environmental-management/national-land-account-experimental-estimates/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Land use, land cover, land tenure and land value for 2015–16 and 2020–21, by SA2.",
+      "publisher_type": "government",
+      "classes": [
+        "land"
+      ],
+      "updates": "Irregular; released 27 November 2024, next release unknown",
+      "cadence": "less-often",
+      "grain": "SA2",
+      "formats": "XLSX data cubes, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Labelled experimental by the ABS."
+    },
+    {
+      "id": "abares-land-use",
+      "name": "Land use and land tenure of Australia",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.agriculture.gov.au/abares/aclump/land-use",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "National maps of what land is used for, classed by the Australian Land Use and Management Classification, with a companion series on land tenure. The catchment scale map was updated in December 2023, and the national scale series runs from 2010–11 to 2020–21.",
+      "publisher_type": "government",
+      "classes": [
+        "land"
+      ],
+      "updates": "Irregular",
+      "cadence": "less-often",
+      "grain": "Mapped grid, national",
+      "formats": "Spatial data downloads; also on the Digital Atlas of Australia",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The land tenure page itself would not open."
+    },
+    {
+      "id": "bitre-road-vehicles-australia",
+      "name": "Road vehicles, Australia",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.bitre.gov.au/resource/roads-vehicles/road-vehicles-australia-january-2026",
+      "access": [
+        "Report",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The number of vehicles registered for road use on 31 January each year, drawn from state and territory registries through NEVDIS. Tables count vehicles by type, state, postcode, make and model, motive power and year of manufacture.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "Postcode, by make and model",
+      "formats": "PDF report; tables on data.gov.au",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "January 2026 is the fifth release and counts 22.77 million registered motor vehicles. It took over from the ABS Motor Vehicle Census. The data.gov.au listing read still ended at January 2024."
+    },
+    {
+      "id": "abs-motor-vehicle-census",
+      "name": "Motor Vehicle Census",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/tourism-and-transport/motor-vehicle-census-australia/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Vehicles registered at 31 January each year, by state, vehicle type, fuel type and age. The last issue counted 20.1 million at 31 January 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Annual until 2021",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": "ended",
+      "note": "The ABS marks the release as ceased. BITRE's Road vehicles, Australia continues the count."
+    },
+    {
+      "id": "bitre-road-vehicle-entry-and-recall-statistics",
+      "name": "Road vehicle entry and recall statistics",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.bitre.gov.au/roads-vehicles",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Monthly counts of road vehicles entered on the Register of Approved Vehicles, including trailers and caravans, and of the recall notices current that month.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "National, by vehicle type and motive power",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Issues for July and August 2026 were found, the August issue re-released in October. The listing page read was an older copy."
+    },
+    {
+      "id": "infra-green-vehicle-guide",
+      "name": "Green Vehicle Guide",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.greenvehicleguide.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Fuel consumption, carbon dioxide and air pollution figures for light vehicles sold in Australia, model by model.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As models are certified",
+      "cadence": "unstated",
+      "grain": "Per model variant",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page loads by script and gave the reader only its title. This description is from general knowledge."
+    },
+    {
+      "id": "dcceew-commercial-building-disclosure",
+      "name": "Commercial Building Disclosure",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.cbd.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Energy efficiency information must be given in most cases when office space of 1,000 square metres or more is offered for sale or lease. Each disclosure rests on a Building Energy Efficiency Certificate.",
+      "publisher_type": "government",
+      "classes": [
+        "commercial"
+      ],
+      "updates": "As certificates are issued",
+      "cadence": "unstated",
+      "grain": "Per building or office space",
+      "formats": "Web register",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The home page read names a statistics page but no register. Three addresses for the register and its downloadable data would not open, so the register and the department's role are from general knowledge."
+    },
+    {
+      "id": "nabers-rating-register",
+      "name": "NABERS rating register",
+      "custodian": "NABERS",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.nabers.gov.au/ratings/find-a-current-rating",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Current public ratings of buildings: star ratings, expiry dates, energy and water use, indoor environment scores and recycling rates. The whole list can be downloaded, and an API is offered.",
+      "publisher_type": "government",
+      "classes": [
+        "commercial"
+      ],
+      "updates": "As ratings are certified",
+      "cadence": "unstated",
+      "grain": "Per rated building",
+      "formats": "Web search, full download, API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "NABERS is run by the NSW Government on behalf of all Australian governments, from general knowledge."
+    },
+    {
+      "id": "ga-nexis",
+      "name": "National Exposure Information System (NEXIS)",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://data.gov.au/data/dataset/e17f216e-8032-47d9-a895-afebdedf5860",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Modelled counts of residential, commercial and industrial buildings, aggregated to statistical areas. It was the national estimate of what is built where.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual until 2024",
+      "cadence": "annual",
+      "grain": "SA1 at the finest",
+      "formats": "Retired",
+      "licence": "Not specified",
+      "status": "ended",
+      "note": "Geoscience Australia decommissioned NEXIS on 17 June 2025 and retired all its products and data. The archive record names no replacement. Extracts from earlier years remain on data.gov.au through AURIN."
+    },
+    {
+      "id": "abs-total-value-of-dwellings",
+      "name": "Total Value of Dwellings",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The total value, number and mean price of dwellings in each state and territory, with median prices and counts of transfers for each capital city and rest of state.",
+      "publisher_type": "government",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State; capital city and rest of state",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "September quarter 2026 was released on 1 December 2026. The series took over from the Residential Property Price Indexes, which ended with December quarter 2021."
+    },
+    {
+      "id": "abs-national-accounts-balance-sheet",
+      "name": "Australian System of National Accounts",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-system-national-accounts/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The yearly national accounts, including a national balance sheet: the value of the country's land, dwellings, other buildings and equipment.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "2025–26 was released on 23 October 2026. The page lists the separate tables for land and for machinery and equipment among those discontinued. What the balance sheet holds is from general knowledge."
+    },
+    {
+      "id": "abs-consumer-price-index",
+      "name": "Consumer Price Index",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Price indexes each month by expenditure class, including rents and the price of new dwellings.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Capital city, by expenditure class",
+      "formats": "XLSX, CSV, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "October 2026 was released on 25 November 2026. The page does not name motor vehicles; that they are an expenditure class in the tables is from general knowledge."
+    },
+    {
+      "id": "abs-lending-indicators",
+      "name": "Lending Indicators",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/lending-indicators/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "New loan commitments for housing, split between owner occupiers and investors, with average loan sizes by state.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "September quarter 2026 was released on 11 November 2026. The reader cut the page short; that the tables also cover personal loans for road vehicles is from general knowledge."
+    },
+    {
+      "id": "abares-farmland-price-indicator",
+      "name": "Farmland Price Indicator",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.agriculture.gov.au/abares/data/farmland-price-indicator",
+      "access": [
+        "Dashboard",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Estimated prices of broadacre farmland and their change from year to year, by ABARES region and zone.",
+      "publisher_type": "government",
+      "classes": [
+        "land"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "ABARES region",
+      "formats": "Web charts, Excel",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Last updated June 2025 in the copy read. It is built from CoreLogic land transactions, a commercial source."
+    },
+    {
+      "id": "abcb-national-construction-code",
+      "name": "National Construction Code",
+      "custodian": "Australian Building Codes Board",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://ncc.abcb.gov.au/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Australia's primary technical code for buildings, with handbooks and other guidance.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "By edition",
+      "cadence": "less-often",
+      "grain": "National",
+      "formats": "Online code and documents",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page read does not name the current edition or say whether an account is needed."
+    },
+    {
+      "id": "dcceew-australian-heritage-database",
+      "name": "Australian Heritage Database",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Places on the World, National and Commonwealth heritage lists and the former Register of the National Estate, searchable by name and location.",
+      "publisher_type": "government",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As places are listed",
+      "cadence": "unstated",
+      "grain": "Per listed place",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The search page blocks automated readers and the department's page about it would not open. Listed from general knowledge."
+    },
+    {
+      "id": "infra-australian-design-rules",
+      "name": "Australian Design Rules",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national standards for vehicle safety, anti-theft and emissions. They now sit under the Road Vehicle Standards Act 2018, which replaced the 1989 Act on 1 July 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As rules are made or amended",
+      "cadence": "unstated",
+      "grain": "Per rule",
+      "formats": "Web page",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page gives no list or table of the rules and does not say where their text is published."
+    },
+    {
+      "id": "infra-new-vehicle-efficiency-standard",
+      "name": "New Vehicle Efficiency Standard",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/new-vehicle-efficiency-standard",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A standard for new cars sold in Australia, made under the New Vehicle Efficiency Standard Act 2024, meant to lower fuel costs and cut emissions.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Web page",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The regulator's own site would not open, so whether supplier results are published yet could not be confirmed."
+    },
+    {
+      "id": "ga-australian-exposure-information-platform",
+      "name": "Australian Exposure Information Platform",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.aeip.ga.gov.au/",
+      "access": [
+        "Dashboard",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Makes a report of what is exposed in an area drawn on a map: buildings, businesses, people, public facilities, infrastructure and farm commodities. Ready reports cover local government areas and past hazard events.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Any drawn area; local government area",
+      "formats": "Report from a map; API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The platform was built on NEXIS, which was retired on 17 June 2025. The page read, a stored copy of unknown age, does not say what that means for the platform."
+    },
+    {
+      "id": "ga-flood-risk-information-portal",
+      "name": "Australian Flood Risk Information Portal",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://afrip.ga.gov.au/flood-study-web/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "A national index of flood studies and the maps that came out of them, gathered from councils and state agencies.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per flood study",
+      "formats": "Web catalogue",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The address now redirects to an item on the Digital Atlas of Australia, which loads by script and was not read. Listed from general knowledge."
+    },
+    {
+      "id": "acs-national-climate-risk-assessment",
+      "name": "National Climate Risk Assessment",
+      "custodian": "Australian Climate Service",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.acs.gov.au/pages/national-climate-risk-assessment",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national assessment of climate risks, delivered by the Australian Climate Service to help understand the risks and decide what to act on first.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Report and web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The reader was given only the opening lines of the page. Which hazards and areas it covers could not be confirmed."
+    },
+    {
+      "id": "disasterassist-australian-disasters",
+      "name": "Australian disasters",
+      "custodian": "Department of Home Affairs",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.disasterassist.gov.au/find-a-disaster/australian-disasters",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Lists the local government areas declared for each natural disaster, so that people there can apply for recovery payments.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "As disasters are declared",
+      "cadence": "unstated",
+      "grain": "Local government area, per disaster",
+      "formats": "Web table",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The table loads by script and was empty for the reader. The page was last updated 22 September 2024."
+    },
+    {
+      "id": "arpc",
+      "name": "Australian Reinsurance Pool Corporation",
+      "custodian": "Australian Reinsurance Pool Corporation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.arpc.gov.au/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The public corporation that reinsures terrorism risk, since 2003, and cyclone risk, since 1 July 2022. Its site links to statistics, annual reports and lists of insurers.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Reports and web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The statistics page would not open, so what it holds is not described."
+    },
+    {
+      "id": "pc-rogs-emergency-management",
+      "name": "Report on Government Services: emergency management",
+      "custodian": "Productivity Commission",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services",
+      "access": [
+        "Download",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Yearly performance figures for fire and other emergency services in each state and territory, in Part D of the report.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual, with a mid-year update",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "Data downloads",
+      "licence": "Commonwealth copyright, with attribution",
+      "status": null,
+      "note": "The 2026 report was released from 29 January 2026. The section page would not open; that it counts structure fires is from general knowledge."
+    },
+    {
+      "id": "abs-recorded-crime-victims",
+      "name": "Recorded Crime: Victims",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Victims of crime recorded by police each year, including motor vehicle theft, burglary and other theft.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The 2025 issue, released 3 September 2026, counts 66,625 motor vehicle thefts."
+    },
+    {
+      "id": "infra-vehicle-recalls",
+      "name": "Vehicle recalls",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.vehiclerecalls.gov.au/recalls/browse-all-recalls",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Recall notices for road vehicles, each naming the supplier, the models and the years affected.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As recalls are published",
+      "cadence": "monthly-or-faster",
+      "grain": "Per recall, by model",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy read listed recalls dated 10 December 2025. No download or feed is mentioned, and the pages read do not name the department; that it runs the site is from general knowledge."
+    },
+    {
+      "id": "bitre-australian-road-deaths-database",
+      "name": "Australian Road Deaths Database",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.bitre.gov.au/statistics/safety/fatal_road_crash_database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Every fatal road crash and every death: date and time, location, crash type and the vehicle types involved, with the age, gender and road user group of each person killed.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Monthly, around the 14th",
+      "cadence": "monthly-or-faster",
+      "grain": "Per fatal crash and per fatality",
+      "formats": "Downloadable tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It records deaths, not damage: a crash without a fatality is outside it. Heavy vehicle detail lags by two months."
+    },
+    {
+      "id": "infra-national-road-safety-data-hub",
+      "name": "National Road Safety Data Hub",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://datahub.roadsafety.gov.au/",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A national hub working towards consistent road safety data, with headline counts of road deaths.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "National on the page read",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It reported 1,325 road deaths in the 12 months to June 2026. The page read is thin and names no datasets or operator; the department is given from general knowledge."
+    }
+  ]
+}

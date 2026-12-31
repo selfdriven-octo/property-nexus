@@ -1,0 +1,72 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "publisher_type": {
+    "id": "local",
+    "name": "Local councils"
+  },
+  "count": 2,
+  "sources": [
+    {
+      "id": "melbourne-clue",
+      "name": "Census of Land Use and Employment (CLUE)",
+      "custodian": "City of Melbourne",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "stock",
+      "url": "https://www.melbourne.vic.gov.au/census-land-use-and-employment-clue",
+      "access": [
+        "Dashboard",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A count of every building in the City of Melbourne: floor space by use, office vacancy, employment, year of construction, floors, dwellings and parking. An open dataset lists each building from 2002 to 2025.",
+      "publisher_type": "local",
+      "classes": [
+        "commercial",
+        "housing"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "grain": "Per building and per block",
+      "formats": "Interactive charts; open data with an API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The open data page loaded only in part and showed no licence."
+    },
+    {
+      "id": "brisbane-flood-awareness-map",
+      "name": "Flood Awareness Map",
+      "custodian": "Brisbane City Council",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.brisbane.qld.gov.au/community-and-safety/community-safety/disasters-and-emergencies/be-prepared/flooding-in-brisbane/flood-awareness-map",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The chance each year of flooding from river, creek and storm tide across Brisbane, and the impact of overland flow. It does not show depth or speed.",
+      "publisher_type": "local",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Interactive map",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    }
+  ]
+}

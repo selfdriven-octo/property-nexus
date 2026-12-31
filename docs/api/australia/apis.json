@@ -1,0 +1,587 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "description": "Sources that expose a machine API.",
+  "count": 19,
+  "sources": [
+    {
+      "id": "ga-digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A national map platform that brings together location data from across government, to view or to call as web services.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "unstated",
+      "grain": "Varies by dataset",
+      "formats": "Web maps and web services",
+      "licence": "Varies by dataset",
+      "status": null,
+      "note": "The page loads by script and gave the reader only its one-line description. That it carries address, boundary, land use and hazard layers is from general knowledge."
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.openstreetmap.org/copyright",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A map of the world drawn by volunteers, with building outlines, addresses and land use wherever contributors have added them.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per mapped feature",
+      "formats": "Planet and regional extracts; editing and query APIs",
+      "licence": "ODbL",
+      "status": null,
+      "note": "The page read is the licence page, which credits Geoscape administrative boundaries among its Australian sources. Formats are from general knowledge, and coverage of buildings in Australia varies from suburb to suburb."
+    },
+    {
+      "id": "nsw-cadastre",
+      "name": "NSW Cadastre web service",
+      "custodian": "NSW Spatial Services",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://data.nsw.gov.au/data/dataset/nsw-cadastre-web-service",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A map service of the NSW Digital Cadastral Database, with layers for lots, plans and sections. A point can be looked up by lot, section and plan number.",
+      "publisher_type": "state",
+      "classes": [
+        "land"
+      ],
+      "updates": "As needed; the record was last updated 7 May 2026",
+      "cadence": "unstated",
+      "grain": "Per lot",
+      "formats": "WMS, ArcGIS REST",
+      "licence": "CC BY 3.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-vicmap-property",
+      "name": "Vicmap Property",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://www.land.vic.gov.au/maps-and-spatial/spatial-data/vicmap-catalogue/vicmap-property",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Victoria's map base of land parcels and properties, with standard parcel identifiers, council property numbers, proposed parcels, easements and a marker of freehold or Crown land.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per parcel and per property",
+      "formats": "Data.Vic downloads; Vicmap as a Service on ArcGIS Online",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "qld-cadastral-data",
+      "name": "Cadastral data: Queensland series",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://www.data.qld.gov.au/dataset/cadastral-data-queensland-series",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Every current land parcel in Queensland with its lot on plan description. The page says it is not the legal source of boundaries.",
+      "publisher_type": "state",
+      "classes": [
+        "land"
+      ],
+      "updates": "Weekly, on Sundays",
+      "cadence": "monthly-or-faster",
+      "grain": "Per parcel",
+      "formats": "SHP, TAB, FGDB, KMZ, GPKG; ArcGIS REST and WMS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The copy of the page read showed data last updated 14 June 2026."
+    },
+    {
+      "id": "nhtsa-vpic",
+      "name": "vPIC vehicle API",
+      "custodian": "US National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://vpic.nhtsa.dot.gov/api/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Decodes a vehicle identification number into make, model, year and build details, and lists manufacturers and world manufacturer identifier codes.",
+      "publisher_type": "international",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per VIN",
+      "formats": "JSON, XML, CSV; a standalone database download",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page mentions no key. It is built from what manufacturers report to the US regulator, so a vehicle made only for the Australian market may decode in part or not at all; that caveat is from general knowledge."
+    },
+    {
+      "id": "nntt-spatial-data",
+      "name": "Native title spatial data",
+      "custodian": "National Native Title Tribunal",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.nntt.gov.au/assistance/geospatial/spatial-data",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Boundaries of native title applications, registered claims, determinations and outcomes, Indigenous land use agreements, representative body areas and future act notices.",
+      "publisher_type": "government",
+      "classes": [
+        "land"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application, determination or agreement",
+      "formats": "Shapefile, file geodatabase, Esri REST services",
+      "licence": "Reuse permitted with attribution to the NNTT",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "abs-building-activity",
+      "name": "Building Activity",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Dwellings commenced, under construction and completed, and the value of work done on new homes, alterations and non-residential building.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State; some series by capital city; building type down to the storeys of an apartment block",
+      "formats": "XLSX, XLSB, CSV, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "June quarter 2026 was released on 7 October 2026. September quarter is due on 13 January 2027."
+    },
+    {
+      "id": "vic-vehicle-registration-snapshot",
+      "name": "Whole fleet vehicle registration snapshot by postcode",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "stock",
+      "url": "https://discover.data.vic.gov.au/dataset/whole-fleet-vehicle-registration-snapshot-by-postcode",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Registered vehicles in Victoria each quarter, counted by postcode, make, fuel type, vehicle class, year of manufacture and colour. Boats and trailers are left out.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Postcode, by make",
+      "formats": "CSV, Data API",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The latest file was for the third quarter of 2026."
+    },
+    {
+      "id": "nabers-rating-register",
+      "name": "NABERS rating register",
+      "custodian": "NABERS",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.nabers.gov.au/ratings/find-a-current-rating",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Current public ratings of buildings: star ratings, expiry dates, energy and water use, indoor environment scores and recycling rates. The whole list can be downloaded, and an API is offered.",
+      "publisher_type": "government",
+      "classes": [
+        "commercial"
+      ],
+      "updates": "As ratings are certified",
+      "cadence": "unstated",
+      "grain": "Per rated building",
+      "formats": "Web search, full download, API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "NABERS is run by the NSW Government on behalf of all Australian governments, from general knowledge."
+    },
+    {
+      "id": "melbourne-clue",
+      "name": "Census of Land Use and Employment (CLUE)",
+      "custodian": "City of Melbourne",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "stock",
+      "url": "https://www.melbourne.vic.gov.au/census-land-use-and-employment-clue",
+      "access": [
+        "Dashboard",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A count of every building in the City of Melbourne: floor space by use, office vacancy, employment, year of construction, floors, dwellings and parking. An open dataset lists each building from 2002 to 2025.",
+      "publisher_type": "local",
+      "classes": [
+        "commercial",
+        "housing"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "grain": "Per building and per block",
+      "formats": "Interactive charts; open data with an API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The open data page loaded only in part and showed no licence."
+    },
+    {
+      "id": "abs-consumer-price-index",
+      "name": "Consumer Price Index",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Price indexes each month by expenditure class, including rents and the price of new dwellings.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Capital city, by expenditure class",
+      "formats": "XLSX, CSV, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "October 2026 was released on 25 November 2026. The page does not name motor vehicles; that they are an expenditure class in the tables is from general knowledge."
+    },
+    {
+      "id": "bis-property-prices",
+      "name": "BIS property price statistics",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://data.bis.org/topics/RPP",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Residential property price series for about 60 economies, with a companion dataset on commercial property prices.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "grain": "National; some regional and property-type series",
+      "formats": "Bulk downloads, API",
+      "licence": "BIS terms of permitted use",
+      "status": null,
+      "note": "Last released 26 November 2026. The page does not name Australia; that it is covered is from general knowledge."
+    },
+    {
+      "id": "nsw-planning-portal-open-data",
+      "name": "NSW Planning Portal open data",
+      "custodian": "NSW Department of Planning, Housing and Infrastructure",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://www.planningportal.nsw.gov.au/opendata",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Development applications and complying development certificates lodged through the state's online planning system, with land zoning and other planning layers, as datasets and APIs.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "unstated",
+      "grain": "Per application; per zone",
+      "formats": "APIs and spatial datasets",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page gave the reader nothing and a second address would not open. Listed from general knowledge."
+    },
+    {
+      "id": "vic-vicmap-planning-zones",
+      "name": "Vicmap Planning: planning scheme zones",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://discover.data.vic.gov.au/dataset/vicmap-planning-planning-scheme-zone-polygon",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The land use zone of every piece of land under every Victorian planning scheme, such as residential, industrial or rural.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per zone polygon",
+      "formats": "SHP, GDB, TAB, DWG, DXF; WMS, WFS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "planningalerts-api",
+      "name": "PlanningAlerts API",
+      "custodian": "OpenAustralia Foundation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.planningalerts.org.au/api/howto",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "Planning applications gathered each day from planning authorities around Australia, searchable by location, authority, postcode or suburb. It is the one place found where council applications are collected nationally.",
+      "publisher_type": "research",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application",
+      "formats": "REST API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "A key is needed. There is a 14-day trial and a free tier for strictly non-commercial public benefit; the standard tier is $3,850 a month plus GST. Run by a charity."
+    },
+    {
+      "id": "ga-australian-exposure-information-platform",
+      "name": "Australian Exposure Information Platform",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.aeip.ga.gov.au/",
+      "access": [
+        "Dashboard",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Makes a report of what is exposed in an area drawn on a map: buildings, businesses, people, public facilities, infrastructure and farm commodities. Ready reports cover local government areas and past hazard events.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Any drawn area; local government area",
+      "formats": "Report from a map; API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The platform was built on NEXIS, which was retired on 17 June 2025. The page read, a stored copy of unknown age, does not say what that means for the platform."
+    },
+    {
+      "id": "nsw-bush-fire-prone-land",
+      "name": "Bush Fire Prone Land",
+      "custodian": "NSW Rural Fire Service",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://datasets.seed.nsw.gov.au/dataset/bush-fire-prone-land",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The areas of NSW designated as bush fire prone, used to control development where the risk is higher.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As needed; last revised 13 March 2024",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Shapefile, WFS, map viewer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-designated-bushfire-prone-area",
+      "name": "Designated Bushfire Prone Area",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://discover.data.vic.gov.au/dataset/designated-bushfire-prone-area-bpa",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The areas of Victoria where new buildings, alterations and additions must meet the construction code's bushfire requirements, at a minimum of BAL 12.5.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated; last updated 30 November 2026",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "SHP, GDB, TAB, DWG, DXF; WMS, WFS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    }
+  ]
+}

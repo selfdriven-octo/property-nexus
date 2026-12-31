@@ -1,0 +1,305 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "domain": {
+    "id": "rules",
+    "title": "Planning, approvals & standards"
+  },
+  "count": 10,
+  "sources": [
+    {
+      "id": "nsw-planning-portal-open-data",
+      "name": "NSW Planning Portal open data",
+      "custodian": "NSW Department of Planning, Housing and Infrastructure",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://www.planningportal.nsw.gov.au/opendata",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Development applications and complying development certificates lodged through the state's online planning system, with land zoning and other planning layers, as datasets and APIs.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "unstated",
+      "grain": "Per application; per zone",
+      "formats": "APIs and spatial datasets",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page gave the reader nothing and a second address would not open. Listed from general knowledge."
+    },
+    {
+      "id": "vic-vicmap-planning-zones",
+      "name": "Vicmap Planning: planning scheme zones",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://discover.data.vic.gov.au/dataset/vicmap-planning-planning-scheme-zone-polygon",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The land use zone of every piece of land under every Victorian planning scheme, such as residential, industrial or rural.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per zone polygon",
+      "formats": "SHP, GDB, TAB, DWG, DXF; WMS, WFS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "sa-plansa",
+      "name": "PlanSA",
+      "custodian": "Department for Housing and Urban Development (South Australia)",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://plan.sa.gov.au/",
+      "access": [
+        "Search",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "South Australia's planning system online: a register for tracking development applications, the Property and Planning Atlas with free zoning maps, the Planning and Design Code, and performance indicators.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application; per parcel on the atlas",
+      "formats": "Web register, map and online code",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-building-permit-data",
+      "name": "Building permit data",
+      "custodian": "Building and Plumbing Commission (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://www.bpc.vic.gov.au/about/data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Building permits issued in Victoria, in one file for each year from 2009, with monthly summaries.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Yearly permit files; the page does not list their fields",
+      "formats": "XLSB yearly files, XLSX monthly summaries",
+      "licence": "DataVic Access Policy and data.vic.gov.au terms",
+      "status": null,
+      "note": "Monthly summaries ran to October 2026. The Victorian Building Authority now trades as the Building and Plumbing Commission."
+    },
+    {
+      "id": "planningalerts-api",
+      "name": "PlanningAlerts API",
+      "custodian": "OpenAustralia Foundation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.planningalerts.org.au/api/howto",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "Planning applications gathered each day from planning authorities around Australia, searchable by location, authority, postcode or suburb. It is the one place found where council applications are collected nationally.",
+      "publisher_type": "research",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application",
+      "formats": "REST API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "A key is needed. There is a 14-day trial and a free tier for strictly non-commercial public benefit; the standard tier is $3,850 a month plus GST. Run by a charity."
+    },
+    {
+      "id": "abcb-national-construction-code",
+      "name": "National Construction Code",
+      "custodian": "Australian Building Codes Board",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://ncc.abcb.gov.au/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Australia's primary technical code for buildings, with handbooks and other guidance.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "By edition",
+      "cadence": "less-often",
+      "grain": "National",
+      "formats": "Online code and documents",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page read does not name the current edition or say whether an account is needed."
+    },
+    {
+      "id": "dcceew-australian-heritage-database",
+      "name": "Australian Heritage Database",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Places on the World, National and Commonwealth heritage lists and the former Register of the National Estate, searchable by name and location.",
+      "publisher_type": "government",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As places are listed",
+      "cadence": "unstated",
+      "grain": "Per listed place",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The search page blocks automated readers and the department's page about it would not open. Listed from general knowledge."
+    },
+    {
+      "id": "vic-heritage-database",
+      "name": "Victorian Heritage Database",
+      "custodian": "Heritage Council of Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://vhd.heritagecouncil.vic.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The Victorian Heritage Register and Heritage Inventory, local heritage overlay records from 29 planning schemes, National Trust listings and the war heritage inventory.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As places are listed",
+      "cadence": "unstated",
+      "grain": "Per listed place",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "infra-australian-design-rules",
+      "name": "Australian Design Rules",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national standards for vehicle safety, anti-theft and emissions. They now sit under the Road Vehicle Standards Act 2018, which replaced the 1989 Act on 1 July 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As rules are made or amended",
+      "cadence": "unstated",
+      "grain": "Per rule",
+      "formats": "Web page",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page gives no list or table of the rules and does not say where their text is published."
+    },
+    {
+      "id": "infra-new-vehicle-efficiency-standard",
+      "name": "New Vehicle Efficiency Standard",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/new-vehicle-efficiency-standard",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A standard for new cars sold in Australia, made under the New Vehicle Efficiency Standard Act 2024, meant to lower fuel costs and cut emissions.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Web page",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The regulator's own site would not open, so whether supplier results are published yet could not be confirmed."
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "domain": {
+    "id": "value",
+    "title": "Sales, values & rents"
+  },
+  "count": 18,
+  "sources": [
+    {
+      "id": "abs-total-value-of-dwellings",
+      "name": "Total Value of Dwellings",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The total value, number and mean price of dwellings in each state and territory, with median prices and counts of transfers for each capital city and rest of state.",
+      "publisher_type": "government",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State; capital city and rest of state",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "September quarter 2026 was released on 1 December 2026. The series took over from the Residential Property Price Indexes, which ended with December quarter 2021."
+    },
+    {
+      "id": "abs-national-accounts-balance-sheet",
+      "name": "Australian System of National Accounts",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-system-national-accounts/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The yearly national accounts, including a national balance sheet: the value of the country's land, dwellings, other buildings and equipment.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "2025–26 was released on 23 October 2026. The page lists the separate tables for land and for machinery and equipment among those discontinued. What the balance sheet holds is from general knowledge."
+    },
+    {
+      "id": "abs-consumer-price-index",
+      "name": "Consumer Price Index",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Price indexes each month by expenditure class, including rents and the price of new dwellings.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Capital city, by expenditure class",
+      "formats": "XLSX, CSV, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "October 2026 was released on 25 November 2026. The page does not name motor vehicles; that they are an expenditure class in the tables is from general knowledge."
+    },
+    {
+      "id": "abs-lending-indicators",
+      "name": "Lending Indicators",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/lending-indicators/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "New loan commitments for housing, split between owner occupiers and investors, with average loan sizes by state.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "September quarter 2026 was released on 11 November 2026. The reader cut the page short; that the tables also cover personal loans for road vehicles is from general knowledge."
+    },
+    {
+      "id": "apra-adi-property-exposures",
+      "name": "Quarterly ADI property exposures",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.apra.gov.au/quarterly-authorised-deposit-taking-institution-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "What banks and other deposit takers have lent against property: commercial property exposures from March 2004, and residential mortgages outstanding and newly approved from March 2019.",
+      "publisher_type": "regulator",
+      "classes": [
+        "commercial",
+        "housing"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Industry totals",
+      "formats": "Spreadsheets, with charts and summary tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy of the page read was old: its latest release was for September 2025."
+    },
+    {
+      "id": "nsw-bulk-land-values",
+      "name": "Bulk land value information",
+      "custodian": "NSW Valuer General",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://data.nsw.gov.au/data/dataset/327f9982-e610-4ffe-a51c-4047e97c7e7d",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "The land value of every property in NSW for up to five valuing years, free, in one file per local government area, from July 2017 onwards.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per property",
+      "formats": "Zipped CSV, one file per local government area",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Access to the files is by request, which the publisher says is to ensure the licence terms are followed. The record is kept by Property NSW for the Valuer General."
+    },
+    {
+      "id": "nsw-property-sales-information",
+      "name": "Bulk property sales information",
+      "custodian": "NSW Valuer General",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.nsw.gov.au/housing-and-construction/land-values-nsw/how-to-find-property-sales-information",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Property sales in NSW since 1990, taken from the notices of sale lodged with Land Registry Services: address, price and land area for each sale.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Ongoing; a sale usually arrives within eight weeks of settlement",
+      "cadence": "monthly-or-faster",
+      "grain": "Per sale",
+      "formats": "Bulk data files; a sales search tool",
+      "licence": "CC BY-NC-ND 4.0; commercial use needs a Property Sales Information licence",
+      "status": null,
+      "note": "Of the sources found for this edition, this is the only one that gives sale-by-sale records for free. Use is non-commercial only."
+    },
+    {
+      "id": "vic-property-sales-statistics",
+      "name": "Property sales statistics",
+      "custodian": "Valuer-General Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.land.vic.gov.au/valuations/resources-and-reports/property-sales-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Median sale prices by suburb for houses, units and vacant land each quarter, and yearly medians over ten years that also cover commercial, industrial and rural property.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Suburb",
+      "formats": "XLSX, XLS, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "June quarter 2026 was released in December 2026, about six months after the quarter closed. Individual sales are not published."
+    },
+    {
+      "id": "qld-find-your-land-valuation",
+      "name": "Find your land valuation",
+      "custodian": "Queensland Valuer-General",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.qld.gov.au/environment/land/title/valuation",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Looks up the statutory land valuation of a Queensland property, with other data for the property and its local area.",
+      "publisher_type": "state",
+      "classes": [
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per property",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page mentions no bulk file and no sales data."
+    },
+    {
+      "id": "sa-metro-median-house-sales",
+      "name": "Metro median house sales",
+      "custodian": "Department for Housing and Urban Development (South Australia)",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://data.sa.gov.au/data/dataset/metro-median-house-sales",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Median house prices for metropolitan Adelaide by suburb, one file a quarter.",
+      "publisher_type": "state",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Suburb",
+      "formats": "XLSX, XLS, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The latest file was for the third quarter of 2026. The record's own metadata is out of step with its files: it gives the coverage as 2015 to 2016 and the frequency as daily."
+    },
+    {
+      "id": "nsw-revenue-statistics",
+      "name": "Revenue NSW statistics",
+      "custodian": "Revenue NSW",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.revenue.nsw.gov.au/help-centre/resources-library/statistics",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Transfer duty on property, in total and by postcode, first home buyer grants and assistance, and land tax by year from 2020 to 2025.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "land",
+        "commercial"
+      ],
+      "updates": "Varies; the postcode file is annual",
+      "cadence": "annual",
+      "grain": "Postcode for transfer duty",
+      "formats": "XLSX, dashboards",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "No figures on surcharges paid by foreign purchasers were found on the page."
+    },
+    {
+      "id": "nsw-rental-bond-data",
+      "name": "Rental bond data",
+      "custodian": "NSW Fair Trading",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/rental-bond-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Bonds lodged each month with the weekly rent, dwelling type and bedrooms; bonds refunded each quarter with the length of the tenancy; and bonds held each year. All are by postcode.",
+      "publisher_type": "state",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Monthly lodgements, quarterly refunds, annual holdings",
+      "cadence": "monthly-or-faster",
+      "grain": "Postcode",
+      "formats": "XLSX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Lodgements ran to November 2026 when read."
+    },
+    {
+      "id": "vic-rental-report",
+      "name": "Rental Report",
+      "custodian": "Department of Families, Fairness and Housing (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.dffh.vic.gov.au/publications/rental-report",
+      "access": [
+        "Download",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Median weekly rents and rent indexes for Melbourne and regional Victoria, by suburb and local government area, with a count of affordable lettings and a series from June quarter 2000.",
+      "publisher_type": "state",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Suburb and local government area",
+      "formats": "Excel, Word",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy of the page read covered September quarter 2025."
+    },
+    {
+      "id": "qld-rta-median-rents",
+      "name": "Median rents quick finder",
+      "custodian": "Residential Tenancies Authority (Queensland)",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.rta.qld.gov.au/forms-resources/median-rents-quick-finder",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Median weekly rents from the new bonds lodged each quarter, by postcode and dwelling type, from 2012.",
+      "publisher_type": "state",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Postcode",
+      "formats": "Web lookup; a quarterly data page",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The lookup ran to the September quarter of 2026."
+    },
+    {
+      "id": "cotality-home-value-index",
+      "name": "Cotality Home Value Index",
+      "custodian": "Cotality (RP Data Pty Ltd)",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.cotality.com/au/our-data/indices",
+      "access": [
+        "Report",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Monthly and daily indexes of home values, from a private database of Australian property sales and attributes. The page carries index values and a daily back series.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Daily and monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Capital city and region for the index",
+      "formats": "Web table, Excel back series",
+      "licence": "Publisher's terms and disclaimers",
+      "status": "not-open",
+      "note": "Formerly CoreLogic; the old address redirects here. The page does not say which items are free, and its tables were empty for the reader. That the records behind the index are sold is from general knowledge. PropTrack and Domain publish rival indexes and were not opened."
+    },
+    {
+      "id": "bis-property-prices",
+      "name": "BIS property price statistics",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://data.bis.org/topics/RPP",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Residential property price series for about 60 economies, with a companion dataset on commercial property prices.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "grain": "National; some regional and property-type series",
+      "formats": "Bulk downloads, API",
+      "licence": "BIS terms of permitted use",
+      "status": null,
+      "note": "Last released 26 November 2026. The page does not name Australia; that it is covered is from general knowledge."
+    },
+    {
+      "id": "abares-farmland-price-indicator",
+      "name": "Farmland Price Indicator",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.agriculture.gov.au/abares/data/farmland-price-indicator",
+      "access": [
+        "Dashboard",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Estimated prices of broadacre farmland and their change from year to year, by ABARES region and zone.",
+      "publisher_type": "government",
+      "classes": [
+        "land"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "ABARES region",
+      "formats": "Web charts, Excel",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Last updated June 2025 in the copy read. It is built from CoreLogic land transactions, a commercial source."
+    },
+    {
+      "id": "redbook",
+      "name": "RedBook",
+      "custodian": "Automotive Data Services Pty Ltd",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.redbook.com.au/",
+      "access": [
+        "Search",
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Prices, valuations, identification and specifications for vehicles. Model research is free to browse; valuation reports and the pricing and identification data sold to business are paid.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per model variant",
+      "formats": "Web lookup; licensed data services",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "No open source of used vehicle prices was found for this edition."
+    }
+  ]
+}

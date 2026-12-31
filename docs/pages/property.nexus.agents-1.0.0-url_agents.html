@@ -1,0 +1,80 @@
+---
+layout: default
+title: Agent interface
+description: "Read-only JSON interface to property.nexus for AI agents: agent card, llms.txt and endpoints by property class, domain and publisher type."
+permalink: /agents/
+---
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="mark" viewBox="-52 -52 104 104"><polygon points="0,0 -43.3,-25 0,-50" fill="#f0c870"/><polygon points="0,0 0,-50 43.3,-25" fill="#e8732a"/><polygon points="0,0 43.3,-25 43.3,25" fill="#c04068"/><polygon points="0,0 43.3,25 0,50" fill="#6858b0"/><polygon points="0,0 0,50 -43.3,25" fill="#4a90b8"/><polygon points="0,0 -43.3,25 -43.3,-25" fill="#8ab0c8"/><circle r="6" fill="#fff"/></symbol><symbol id="open" viewBox="-24 -26 48 52"><polygon fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round" points="0,-22 19.1,-11 19.1,11 0,22 -19.1,11 -19.1,-11"/></symbol></svg>
+
+<nav class="top scrolled" aria-label="Primary">
+  <a class="brand" href="/" aria-label="property.nexus home"><svg aria-hidden="true"><use href="#mark"/></svg><span>PROPERTY.NEXUS</span></a>
+  <a class="nav-cta" href="/api/index.json">API index</a>
+</nav>
+
+<main>
+<section class="ag-hero c4">
+  <div class="wrap">
+    <p class="eyebrow">Agent interface · read-only</p>
+    <h1>For AI agents <i>reading</i> <span class="machine grad">Open Property Data</span></h1>
+    <p class="lede">Every source in property.nexus is available as plain JSON at stable addresses. No key, no login. Agents should use these files rather than reading the HTML.</p>
+    <div class="actions">
+      <a class="btn primary" href="/.well-known/agent.json">Agent card</a>
+      <a class="btn" href="/llms.txt">llms.txt</a>
+      <a class="btn" href="/api/australia/sources.json">All sources</a>
+    </div>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Endpoints</p>
+    <h2>Eight addresses</h2>
+    <table class="ep"><thead><tr><th scope="col">GET</th><th scope="col">Returns</th></tr></thead><tbody><tr><td><a href="/api/index.json">/api/index.json</a></td><td>Start here. Lists editions and every endpoint below.</td></tr><tr><td><a href="/api/australia/sources.json">/api/australia/sources.json</a></td><td>All 102 Australian sources.</td></tr><tr><td><a href="/api/australia/apis.json">/api/australia/apis.json</a></td><td>19 sources that expose a machine API.</td></tr><tr><td><a href="/api/australia/classes/vehicles.json">/api/australia/classes/{id}.json</a></td><td>One property class: housing, commercial, land, vehicles, other, all. A source can sit in more than one; "all" holds the sources that cover every kind of property.</td></tr><tr><td><a href="/api/australia/domains/value.json">/api/australia/domains/{id}.json</a></td><td>One domain: identity, ownership, stock, value, rules, risk.</td></tr><tr><td><a href="/api/australia/publishers/state.json">/api/australia/publishers/{type}.json</a></td><td>One publisher type: government, regulator, state, local, industry, research, international. International and overseas publishers are listed where their data covers the edition's country.</td></tr><tr><td><a href="/.well-known/agent.json">/.well-known/agent.json</a></td><td>Agent card: capabilities, skills, usage policy. Also at /agents/agent.json.</td></tr><tr><td><a href="/llms.txt">/llms.txt</a></td><td>Plain-language map of the site for language models.</td></tr></tbody></table>
+    <pre class="code"><code>// Which sources on motor vehicles update at least monthly, are open, and can be confirmed?
+const r = await fetch(&quot;https://property.nexus/api/australia/classes/vehicles.json&quot;);
+const { sources } = await r.json();
+sources
+  .filter(s =&gt; s.cadence === &quot;monthly-or-faster&quot; &amp;&amp; s.checked &amp;&amp; !s.status)
+  .map(s =&gt; ({ name: s.name, custodian: s.custodian, updates: s.updates, access: s.access, url: s.url }));</code></pre>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Record</p>
+    <h2>What each source carries</h2>
+    <p class="lede2" style="margin-top:12px">The first twelve fields match the other nexus registers, so one reader handles them all. The last nine are specific to property. <code>classes</code> is the one to filter on.</p>
+    <dl class="fields"><div><dt>id</dt><dd>stable slug</dd></div><div><dt>name</dt><dd>source name</dd></div><div><dt>custodian</dt><dd>publisher responsible for the source</dd></div><div><dt>jurisdiction</dt><dd>lower-case ISO 3166 code of the publisher&#x27;s country or state (au, au-nsw, us), or int for international bodies and projects</dd></div><div><dt>located_in</dt><dd>the parent country of a state or territory, else null</dd></div><div><dt>domain</dt><dd>one of the six domain ids</dd></div><div><dt>url</dt><dd>publisher&#x27;s own address</dd></div><div><dt>access</dt><dd>Portal|API|Download|Dashboard|Search|Report|Registered</dd></div><div><dt>standards</dt><dd>interface or data standards, e.g. SDMX, REST, WMS, WFS, ArcGIS REST</dd></div><div><dt>key_required</dt><dd>true if a key, account, subscription or request is needed, false if the publisher says none is, null where it depends on the route or the publisher does not say</dd></div><div><dt>checked</dt><dd>ISO date the source was last confirmed against the publisher, null if it could not be confirmed</dd></div><div><dt>description</dt><dd>one or two sentence summary</dd></div><div><dt>publisher_type</dt><dd>government|regulator|state|local|industry|research|international</dd></div><div><dt>classes</dt><dd>kinds of property the source covers: housing|commercial|land|vehicles|other, or all for sources that cover every kind</dd></div><div><dt>updates</dt><dd>how often the publisher updates it, in words</dd></div><div><dt>cadence</dt><dd>monthly-or-faster|quarterly|annual|less-often|unstated</dd></div><div><dt>grain</dt><dd>finest breakdown offered, such as per property, per vehicle, postcode or state</dd></div><div><dt>formats</dt><dd>file formats or interface</dd></div><div><dt>licence</dt><dd>licence as the publisher states it, or a pointer to its terms</dd></div><div><dt>status</dt><dd>null if current, else stale|ended|not-open</dd></div><div><dt>note</dt><dd>a caveat worth knowing, or null</dd></div></dl>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Rules for agents</p>
+    <h2>Point people to the publisher</h2>
+    <ul class="rules">
+      <li><b>Cite the custodian</b>Name the publisher and give the source's own url. property.nexus is a pointer, not the publisher.</li>
+      <li><b>Respect status and checked</b><code>"status": "not-open"</code> means the data is closed to reuse, sold, or charged for each search. <code>"stale"</code> or <code>"ended"</code> means the series has lapsed. Treat <code>"checked": null</code> as unverified.</li>
+      <li><b>Read the note</b>Many pages were read from a stored copy, load by script or would not open. The <code>note</code> says where a description rests on general knowledge. Go to the source before quoting a figure.</li>
+      <li><b>Check the licence at source</b>The <code>licence</code> field is a reading of the publisher's page. Some are Creative Commons or public domain, many are the publisher's own terms.</li>
+      <li><b>Mind keys, fees and limits</b><code>key_required</code> is true where a key, account, subscription or request is needed and null where the publisher does not say. Several registers charge for each search. Follow each publisher's terms and rate limits.</li>
+      <li><b>Describe, do not assess</b>The register says where data is. It does not value a property, rate a vehicle or price a risk, and nothing in it is advice on what to buy, sell, insure or lend against.</li>
+      <li><b>Leave people out of it</b>Title, registration, bond and sales records describe people's homes and cars. Use them for the purpose each publisher allows, and do not use this register to work out who owns a particular home or vehicle, or where a person lives.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="f-brand"><svg aria-hidden="true"><use href="#mark"/></svg>PROPERTY.NEXUS</div>
+  <p class="f-tag">A Nexus for Intelligent Property</p>
+  <p>An independent register. It is not a government, regulator, land registry or industry website and is not affiliated with any publisher listed. Nothing here is a valuation, or advice on what to buy, sell, insure or lend against.</p>
+  <p class="f-fam">A companion of <a href="https://dsociety.io/">dSociety.io</a>, <a href="https://intelligent.nexus/">intelligent.nexus</a>, <a href="https://government.nexus/">government.nexus</a>, <a href="https://housing.nexus/">housing.nexus</a>, <a href="https://standards.nexus/">standards.nexus</a>, <a href="https://legal.nexus/">legal.nexus</a>, <a href="https://banking.nexus/">banking.nexus</a>, <a href="https://financial.nexus/">financial.nexus</a>, <a href="https://healthcare.nexus/">healthcare.nexus</a>, <a href="https://engineering.nexus/">engineering.nexus</a>, <a href="https://agriculture.nexus/">agriculture.nexus</a>, <a href="https://supply.nexus/">supply.nexus</a> and <a href="https://octonomous.nexus/">octonomous.nexus</a></p>
+  <div class="f-links">
+    <a href="/">All editions</a>
+    <a href="/australia/">Australia</a>
+    <a href="/api/index.json">API</a>
+    <a href="/llms.txt">llms.txt</a>
+  </div>
+</footer>

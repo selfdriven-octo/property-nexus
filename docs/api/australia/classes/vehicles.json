@@ -1,0 +1,738 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "class": {
+    "id": "vehicles",
+    "name": "Motor vehicles",
+    "about": "Cars, motorcycles, trucks and trailers: registrations, approvals, security interests, safety ratings, recalls and theft."
+  },
+  "count": 26,
+  "sources": [
+    {
+      "id": "infra-register-of-approved-vehicles",
+      "name": "Register of Approved Vehicles",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/rvs/rav",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "An online, publicly searchable database of road vehicles that meet the Road Vehicle Standards Act 2018 and are approved for the Australian market. The Act took effect on 1 July 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As vehicles are entered",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The pages read do not say which fields can be searched. BITRE publishes monthly counts of entries, listed under Stock."
+    },
+    {
+      "id": "austroads-nevdis",
+      "name": "NEVDIS",
+      "custodian": "Austroads",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://austroads.gov.au/drivers-and-vehicles/nevdis",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "The national exchange of vehicle and driver licence records between the eight state and territory road agencies, built on one vehicle, one VIN. It feeds provenance checks, insurance underwriting and recalls. The public reaches it only through a PPSR search.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Closed exchange",
+      "licence": "Not open; supplied to road agencies and other organisations",
+      "status": "not-open",
+      "note": "Austroads publishes no statistics or open data from it. BITRE's yearly vehicle counts are drawn from NEVDIS."
+    },
+    {
+      "id": "nhtsa-vpic",
+      "name": "vPIC vehicle API",
+      "custodian": "US National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://vpic.nhtsa.dot.gov/api/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Decodes a vehicle identification number into make, model, year and build details, and lists manufacturers and world manufacturer identifier codes.",
+      "publisher_type": "international",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per VIN",
+      "formats": "JSON, XML, CSV; a standalone database download",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page mentions no key. It is built from what manufacturers report to the US regulator, so a vehicle made only for the Australian market may decode in part or not at all; that caveat is from general knowledge."
+    },
+    {
+      "id": "nsw-check-vehicle-registration",
+      "name": "Check a vehicle registration",
+      "custodian": "Service NSW",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://www.service.nsw.gov.au/transaction/check-a-vehicle-registration",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A free check by NSW plate number: registration expiry, suspension or cancellation, restrictions, concessions, the CTP insurer and up to three yearly odometer readings.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It does not show make, model or written-off status, and covers only vehicles registered in NSW. The other states and territories run their own checks, which were not opened for this edition."
+    },
+    {
+      "id": "afsa-ppsr",
+      "name": "Personal Property Securities Register",
+      "custodian": "Australian Financial Security Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.ppsr.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national noticeboard of security interests in personal property. A search shows whether a car, a boat or other goods are recorded as security for a debt. A car search can also show whether it is recorded as stolen or written off.",
+      "publisher_type": "regulator",
+      "classes": [
+        "vehicles",
+        "other"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per item by serial number, or per grantor",
+      "formats": "Web search; a business-to-government channel for high volumes",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "A search costs $2. The register shows claims over property, not who owns it."
+    },
+    {
+      "id": "afsa-ppsr-statistics",
+      "name": "PPSR quarterly statistics",
+      "custodian": "Australian Financial Security Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.afsa.gov.au/about-us/statistics-and-insights/headline-statistics/ppsr-quarterly-statistics",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Counts of searches and registrations on the register each quarter, by search type, user type and class of collateral.",
+      "publisher_type": "regulator",
+      "classes": [
+        "vehicles",
+        "other"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "National, by month",
+      "formats": "CSV time series, web tables and charts",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The September quarter 2026 shows 3.58 million searches. AFSA reports 10.7 million active registrations at 30 June 2026, and in 2025 motor vehicle searches by serial number were about 56 per cent of all searches."
+    },
+    {
+      "id": "abs-census",
+      "name": "Census of Population and Housing",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/census/find-census-data",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Counts every dwelling and household: the structure of the dwelling, bedrooms, tenure, rent and mortgage payments, and the number of motor vehicles kept at each home.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Every five years",
+      "cadence": "less-often",
+      "grain": "Down to SA1",
+      "formats": "TableBuilder, DataPacks, GeoPackages, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The latest data on the page is from 2021. A Census was due in August 2026; the page read, dated May 2025, does not mention its data. The list of topics is from general knowledge."
+    },
+    {
+      "id": "bitre-road-vehicles-australia",
+      "name": "Road vehicles, Australia",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.bitre.gov.au/resource/roads-vehicles/road-vehicles-australia-january-2026",
+      "access": [
+        "Report",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The number of vehicles registered for road use on 31 January each year, drawn from state and territory registries through NEVDIS. Tables count vehicles by type, state, postcode, make and model, motive power and year of manufacture.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "Postcode, by make and model",
+      "formats": "PDF report; tables on data.gov.au",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "January 2026 is the fifth release and counts 22.77 million registered motor vehicles. It took over from the ABS Motor Vehicle Census. The data.gov.au listing read still ended at January 2024."
+    },
+    {
+      "id": "abs-motor-vehicle-census",
+      "name": "Motor Vehicle Census",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/tourism-and-transport/motor-vehicle-census-australia/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Vehicles registered at 31 January each year, by state, vehicle type, fuel type and age. The last issue counted 20.1 million at 31 January 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Annual until 2021",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": "ended",
+      "note": "The ABS marks the release as ceased. BITRE's Road vehicles, Australia continues the count."
+    },
+    {
+      "id": "bitre-road-vehicle-entry-and-recall-statistics",
+      "name": "Road vehicle entry and recall statistics",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.bitre.gov.au/roads-vehicles",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Monthly counts of road vehicles entered on the Register of Approved Vehicles, including trailers and caravans, and of the recall notices current that month.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "National, by vehicle type and motive power",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Issues for July and August 2026 were found, the August issue re-released in October. The listing page read was an older copy."
+    },
+    {
+      "id": "vic-vehicle-registration-snapshot",
+      "name": "Whole fleet vehicle registration snapshot by postcode",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "stock",
+      "url": "https://discover.data.vic.gov.au/dataset/whole-fleet-vehicle-registration-snapshot-by-postcode",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Registered vehicles in Victoria each quarter, counted by postcode, make, fuel type, vehicle class, year of manufacture and colour. Boats and trailers are left out.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Postcode, by make",
+      "formats": "CSV, Data API",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The latest file was for the third quarter of 2026."
+    },
+    {
+      "id": "fcai-vfacts",
+      "name": "VFACTS",
+      "custodian": "Federal Chamber of Automotive Industries",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.fcai.com.au/get-vfacts/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "The industry's record of new vehicle sales since 1991, covering about 98 per cent of car, commercial vehicle and motorcycle brands, with breakdowns by model, state, fuel type and buyer type.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated on the page",
+      "cadence": "unstated",
+      "grain": "Per model; some reports to the VIN",
+      "formats": "Excel or CSV reports to order",
+      "licence": "Paid, one-off or by subscription",
+      "status": "not-open",
+      "note": "A sample report is free. Prices are not listed."
+    },
+    {
+      "id": "infra-green-vehicle-guide",
+      "name": "Green Vehicle Guide",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.greenvehicleguide.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Fuel consumption, carbon dioxide and air pollution figures for light vehicles sold in Australia, model by model.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As models are certified",
+      "cadence": "unstated",
+      "grain": "Per model variant",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page loads by script and gave the reader only its title. This description is from general knowledge."
+    },
+    {
+      "id": "abs-consumer-price-index",
+      "name": "Consumer Price Index",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Price indexes each month by expenditure class, including rents and the price of new dwellings.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Capital city, by expenditure class",
+      "formats": "XLSX, CSV, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "October 2026 was released on 25 November 2026. The page does not name motor vehicles; that they are an expenditure class in the tables is from general knowledge."
+    },
+    {
+      "id": "abs-lending-indicators",
+      "name": "Lending Indicators",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/lending-indicators/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "New loan commitments for housing, split between owner occupiers and investors, with average loan sizes by state.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "vehicles"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "September quarter 2026 was released on 11 November 2026. The reader cut the page short; that the tables also cover personal loans for road vehicles is from general knowledge."
+    },
+    {
+      "id": "redbook",
+      "name": "RedBook",
+      "custodian": "Automotive Data Services Pty Ltd",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.redbook.com.au/",
+      "access": [
+        "Search",
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Prices, valuations, identification and specifications for vehicles. Model research is free to browse; valuation reports and the pricing and identification data sold to business are paid.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per model variant",
+      "formats": "Web lookup; licensed data services",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "No open source of used vehicle prices was found for this edition."
+    },
+    {
+      "id": "infra-australian-design-rules",
+      "name": "Australian Design Rules",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national standards for vehicle safety, anti-theft and emissions. They now sit under the Road Vehicle Standards Act 2018, which replaced the 1989 Act on 1 July 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As rules are made or amended",
+      "cadence": "unstated",
+      "grain": "Per rule",
+      "formats": "Web page",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page gives no list or table of the rules and does not say where their text is published."
+    },
+    {
+      "id": "infra-new-vehicle-efficiency-standard",
+      "name": "New Vehicle Efficiency Standard",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/new-vehicle-efficiency-standard",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A standard for new cars sold in Australia, made under the New Vehicle Efficiency Standard Act 2024, meant to lower fuel costs and cut emissions.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Web page",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The regulator's own site would not open, so whether supplier results are published yet could not be confirmed."
+    },
+    {
+      "id": "abs-recorded-crime-victims",
+      "name": "Recorded Crime: Victims",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Victims of crime recorded by police each year, including motor vehicle theft, burglary and other theft.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The 2025 issue, released 3 September 2026, counts 66,625 motor vehicle thefts."
+    },
+    {
+      "id": "nsw-bocsar-open-datasets",
+      "name": "BOCSAR open datasets",
+      "custodian": "NSW Bureau of Crime Statistics and Research",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://bocsar.nsw.gov.au/statistics-dashboards/open-datasets.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Criminal incidents recorded by NSW Police by offence type, month by month, with tables and rankings by local government area.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Quarterly and annual",
+      "cadence": "quarterly",
+      "grain": "Local government area",
+      "formats": "XLSX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page does not list the offence categories; that they include motor vehicle theft, break and enter and malicious damage to property is from general knowledge."
+    },
+    {
+      "id": "vic-crime-statistics",
+      "name": "Crime statistics data downloads",
+      "custodian": "Crime Statistics Agency (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.crimestatistics.vic.gov.au/crime-statistics/latest-victorian-crime-data/download-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Spreadsheets of recorded offences, criminal incidents and victim reports in Victoria.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated on the page",
+      "cadence": "unstated",
+      "grain": "Not stated on the page",
+      "formats": "Excel",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The copy read was published in 2024 and does not give the period it covers."
+    },
+    {
+      "id": "infra-vehicle-recalls",
+      "name": "Vehicle recalls",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.vehiclerecalls.gov.au/recalls/browse-all-recalls",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Recall notices for road vehicles, each naming the supplier, the models and the years affected.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As recalls are published",
+      "cadence": "monthly-or-faster",
+      "grain": "Per recall, by model",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy read listed recalls dated 10 December 2025. No download or feed is mentioned, and the pages read do not name the department; that it runs the site is from general knowledge."
+    },
+    {
+      "id": "ancap-safety-ratings",
+      "name": "ANCAP safety ratings",
+      "custodian": "ANCAP Safety",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.ancap.com.au/safety-ratings",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Safety ratings for vehicles, searchable by brand, sorted by the year of the rating.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As vehicles are rated",
+      "cadence": "unstated",
+      "grain": "Per model",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The search returned an error to the reader, so no ratings were seen."
+    },
+    {
+      "id": "vic-how-safe-is-your-car",
+      "name": "How Safe Is Your Car",
+      "custodian": "Transport Accident Commission (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.howsafeisyourcar.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Safety ratings for new and used cars in one lookup: ANCAP ratings for new models and Used Car Safety Ratings for older ones.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per model",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page carries Transport Accident Commission and Victorian Government logos but does not say who runs it or how the used car ratings are made."
+    },
+    {
+      "id": "bitre-australian-road-deaths-database",
+      "name": "Australian Road Deaths Database",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.bitre.gov.au/statistics/safety/fatal_road_crash_database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Every fatal road crash and every death: date and time, location, crash type and the vehicle types involved, with the age, gender and road user group of each person killed.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Monthly, around the 14th",
+      "cadence": "monthly-or-faster",
+      "grain": "Per fatal crash and per fatality",
+      "formats": "Downloadable tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It records deaths, not damage: a crash without a fatality is outside it. Heavy vehicle detail lags by two months."
+    },
+    {
+      "id": "infra-national-road-safety-data-hub",
+      "name": "National Road Safety Data Hub",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://datahub.roadsafety.gov.au/",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A national hub working towards consistent road safety data, with headline counts of road deaths.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "National on the page read",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It reported 1,325 road deaths in the 12 months to June 2026. The page read is thin and names no datasets or operator; the department is given from general knowledge."
+    }
+  ]
+}

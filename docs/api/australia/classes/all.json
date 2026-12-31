@@ -1,0 +1,180 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "class": {
+    "id": "all",
+    "name": "All property",
+    "about": "Sources that cover every kind of property, such as insurance statistics, disaster records and the national balance sheet."
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "ga-digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A national map platform that brings together location data from across government, to view or to call as web services.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "unstated",
+      "grain": "Varies by dataset",
+      "formats": "Web maps and web services",
+      "licence": "Varies by dataset",
+      "status": null,
+      "note": "The page loads by script and gave the reader only its one-line description. That it carries address, boundary, land use and hazard layers is from general knowledge."
+    },
+    {
+      "id": "abs-national-accounts-balance-sheet",
+      "name": "Australian System of National Accounts",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-system-national-accounts/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The yearly national accounts, including a national balance sheet: the value of the country's land, dwellings, other buildings and equipment.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "2025–26 was released on 23 October 2026. The page lists the separate tables for land and for machinery and equipment among those discontinued. What the balance sheet holds is from general knowledge."
+    },
+    {
+      "id": "acs-national-climate-risk-assessment",
+      "name": "National Climate Risk Assessment",
+      "custodian": "Australian Climate Service",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.acs.gov.au/pages/national-climate-risk-assessment",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national assessment of climate risks, delivered by the Australian Climate Service to help understand the risks and decide what to act on first.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Report and web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The reader was given only the opening lines of the page. Which hazards and areas it covers could not be confirmed."
+    },
+    {
+      "id": "disasterassist-australian-disasters",
+      "name": "Australian disasters",
+      "custodian": "Department of Home Affairs",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.disasterassist.gov.au/find-a-disaster/australian-disasters",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Lists the local government areas declared for each natural disaster, so that people there can apply for recovery payments.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "As disasters are declared",
+      "cadence": "unstated",
+      "grain": "Local government area, per disaster",
+      "formats": "Web table",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The table loads by script and was empty for the reader. The page was last updated 22 September 2024."
+    },
+    {
+      "id": "ica-historical-catastrophes",
+      "name": "ICA Data Hub: catastrophes",
+      "custodian": "Insurance Council of Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://insurancecouncil.com.au/industry-members/data-hub/",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Natural hazard catastrophes across Australia back to 1967. Recent events show the number of claims, claims incurred, the amount outstanding and the share closed.",
+      "publisher_type": "industry",
+      "classes": [
+        "all"
+      ],
+      "updates": "No schedule given; figures were as at November 2026",
+      "cadence": "unstated",
+      "grain": "Per event",
+      "formats": "XLSX list of normalised catastrophe losses, PDF reports",
+      "licence": "No commercial use; non-commercial extracts must credit the ICA",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "apra-general-insurance-statistics",
+      "name": "Quarterly general insurance statistics",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.apra.gov.au/quarterly-general-insurance-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Industry totals for general insurers, with statistics by class of business, which is where home, motor and commercial property insurance are told apart.",
+      "publisher_type": "regulator",
+      "classes": [
+        "all"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Industry, by class of business",
+      "formats": "Database file with a specification",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy of the page read was old, showing data to June 2024, and said institution-level statistics were on hiatus. It does not name the classes; that they include householders and motor is from general knowledge."
+    }
+  ]
+}

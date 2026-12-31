@@ -1,0 +1,560 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "domain": {
+    "id": "identity",
+    "title": "Addresses, parcels & identifiers"
+  },
+  "count": 19,
+  "sources": [
+    {
+      "id": "geoscape-g-naf",
+      "name": "Geocoded National Address File (G-NAF)",
+      "custodian": "Geoscape Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "About 15.7 million Australian addresses, each with a latitude and longitude, built by Geoscape Australia and published on data.gov.au by the Department of Industry, Science and Resources.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Per address",
+      "formats": "Multi-table text files (about 5 GB unpacked); a single-table G-NAF Core",
+      "licence": "CC BY 4.0 with one added restriction, on use for sending mail",
+      "status": null,
+      "note": "The copy of the page read showed the February 2025 release. Check the page for the current quarter."
+    },
+    {
+      "id": "geoscape-buildings",
+      "name": "Geoscape Buildings",
+      "custodian": "Geoscape Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://geoscape.com.au/data/buildings/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "A national layer of building outlines linked to G-NAF addresses, with optional packs for floor height, roof condition, solar panels and swimming pools. The page sends buyers to a sales team.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated; maintained from satellite and aerial imagery",
+      "cadence": "unstated",
+      "grain": "Per building",
+      "formats": "Licensed data delivery",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "Geoscape is a company owned by the Australian, state and territory governments, from general knowledge. It gives addresses away and sells buildings."
+    },
+    {
+      "id": "ga-digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A national map platform that brings together location data from across government, to view or to call as web services.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "unstated",
+      "grain": "Varies by dataset",
+      "formats": "Web maps and web services",
+      "licence": "Varies by dataset",
+      "status": null,
+      "note": "The page loads by script and gave the reader only its one-line description. That it carries address, boundary, land use and hazard layers is from general knowledge."
+    },
+    {
+      "id": "abs-mesh-blocks",
+      "name": "ASGS Mesh Blocks",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3/jul2021-jun2026/main-structure-and-greater-capital-city-statistical-areas/mesh-blocks",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The smallest areas in the national statistical geography, each given one main land use: residential, commercial, industrial, parkland, education, hospital or medical, transport, primary production, water or other. Edition 3 has 368,286.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Every five years, with the Census",
+      "cadence": "less-often",
+      "grain": "Per Mesh Block, about 30 to 60 dwellings",
+      "formats": "Digital boundary files and allocation tables",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "This page describes Edition 3, for July 2021 to June 2026. Edition 4, for July 2026 to June 2031, was first released on 22 July 2026 and has its own pages."
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.openstreetmap.org/copyright",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A map of the world drawn by volunteers, with building outlines, addresses and land use wherever contributors have added them.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per mapped feature",
+      "formats": "Planet and regional extracts; editing and query APIs",
+      "licence": "ODbL",
+      "status": null,
+      "note": "The page read is the licence page, which credits Geoscape administrative boundaries among its Australian sources. Formats are from general knowledge, and coverage of buildings in Australia varies from suburb to suburb."
+    },
+    {
+      "id": "overture-buildings",
+      "name": "Overture Maps: buildings",
+      "custodian": "Overture Maps Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://docs.overturemaps.org/guides/buildings/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GERS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Building outlines for the whole world, about 2.5 billion, merged from OpenStreetMap, Esri Community Maps, Microsoft, Google Open Buildings and others, with a height where one is known and a stable identifier for each building.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "grain": "Per building",
+      "formats": "Cloud files on Amazon S3 and Azure Blob Storage",
+      "licence": "ODbL",
+      "status": null,
+      "note": "The latest release listed was 2026-11-18.0."
+    },
+    {
+      "id": "microsoft-australia-building-footprints",
+      "name": "Australia Building Footprints",
+      "custodian": "Microsoft",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://github.com/microsoft/AustraliaBuildingFootprints",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "About 11.3 million building outlines traced by machine from satellite imagery of Australia.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "One release; the file is dated June 2020",
+      "cadence": "less-often",
+      "grain": "Per building outline",
+      "formats": "GeoJSON, 845 MB zipped",
+      "licence": "ODbL",
+      "status": "stale",
+      "note": "The imagery is estimated at 2013 to 2018, mostly 2018, so buildings added since are missing."
+    },
+    {
+      "id": "nsw-cadastre",
+      "name": "NSW Cadastre web service",
+      "custodian": "NSW Spatial Services",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://data.nsw.gov.au/data/dataset/nsw-cadastre-web-service",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A map service of the NSW Digital Cadastral Database, with layers for lots, plans and sections. A point can be looked up by lot, section and plan number.",
+      "publisher_type": "state",
+      "classes": [
+        "land"
+      ],
+      "updates": "As needed; the record was last updated 7 May 2026",
+      "cadence": "unstated",
+      "grain": "Per lot",
+      "formats": "WMS, ArcGIS REST",
+      "licence": "CC BY 3.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-vicmap-property",
+      "name": "Vicmap Property",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://www.land.vic.gov.au/maps-and-spatial/spatial-data/vicmap-catalogue/vicmap-property",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Victoria's map base of land parcels and properties, with standard parcel identifiers, council property numbers, proposed parcels, easements and a marker of freehold or Crown land.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per parcel and per property",
+      "formats": "Data.Vic downloads; Vicmap as a Service on ArcGIS Online",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "qld-cadastral-data",
+      "name": "Cadastral data: Queensland series",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://www.data.qld.gov.au/dataset/cadastral-data-queensland-series",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "ArcGIS REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Every current land parcel in Queensland with its lot on plan description. The page says it is not the legal source of boundaries.",
+      "publisher_type": "state",
+      "classes": [
+        "land"
+      ],
+      "updates": "Weekly, on Sundays",
+      "cadence": "monthly-or-faster",
+      "grain": "Per parcel",
+      "formats": "SHP, TAB, FGDB, KMZ, GPKG; ArcGIS REST and WMS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The copy of the page read showed data last updated 14 June 2026."
+    },
+    {
+      "id": "wa-cadastre",
+      "name": "Cadastre (Polygon) (LGATE-217)",
+      "custodian": "Landgate",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://catalogue.data.wa.gov.au/dataset/cadastre-polygon",
+      "access": [
+        "Registered"
+      ],
+      "standards": [
+        "WFS",
+        "WMS"
+      ],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "All land parcel boundaries in Western Australia, Crown and freehold, from the Spatial Cadastral Database. The state catalogue marks it Fees Apply: access is by request, under a paid subscription.",
+      "publisher_type": "state",
+      "classes": [
+        "land"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per parcel",
+      "formats": "GeoPackage, FGDB, GeoJSON, SHP; WFS, WMS",
+      "licence": "Landgate Personal Use Licence unless otherwise authorised",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "tas-thelist-open-data",
+      "name": "theLIST open data",
+      "custodian": "Department of Natural Resources and Environment Tasmania",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://listdata.thelist.tas.gov.au/opendata/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The download point for open datasets from the Land Information System Tasmania.",
+      "publisher_type": "state",
+      "classes": [
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per parcel, from general knowledge",
+      "formats": "Zipped spatial files",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": "The page read covered only layer files for mapping software and was last modified in March 2023. That the open datasets include cadastral parcels is from general knowledge."
+    },
+    {
+      "id": "infra-register-of-approved-vehicles",
+      "name": "Register of Approved Vehicles",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/rvs/rav",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "An online, publicly searchable database of road vehicles that meet the Road Vehicle Standards Act 2018 and are approved for the Australian market. The Act took effect on 1 July 2021.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As vehicles are entered",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The pages read do not say which fields can be searched. BITRE publishes monthly counts of entries, listed under Stock."
+    },
+    {
+      "id": "austroads-nevdis",
+      "name": "NEVDIS",
+      "custodian": "Austroads",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://austroads.gov.au/drivers-and-vehicles/nevdis",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "The national exchange of vehicle and driver licence records between the eight state and territory road agencies, built on one vehicle, one VIN. It feeds provenance checks, insurance underwriting and recalls. The public reaches it only through a PPSR search.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Closed exchange",
+      "licence": "Not open; supplied to road agencies and other organisations",
+      "status": "not-open",
+      "note": "Austroads publishes no statistics or open data from it. BITRE's yearly vehicle counts are drawn from NEVDIS."
+    },
+    {
+      "id": "nhtsa-vpic",
+      "name": "vPIC vehicle API",
+      "custodian": "US National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://vpic.nhtsa.dot.gov/api/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Decodes a vehicle identification number into make, model, year and build details, and lists manufacturers and world manufacturer identifier codes.",
+      "publisher_type": "international",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per VIN",
+      "formats": "JSON, XML, CSV; a standalone database download",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page mentions no key. It is built from what manufacturers report to the US regulator, so a vehicle made only for the Australian market may decode in part or not at all; that caveat is from general knowledge."
+    },
+    {
+      "id": "nsw-check-vehicle-registration",
+      "name": "Check a vehicle registration",
+      "custodian": "Service NSW",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://www.service.nsw.gov.au/transaction/check-a-vehicle-registration",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A free check by NSW plate number: registration expiry, suspension or cancellation, restrictions, concessions, the CTP insurer and up to three yearly odometer readings.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per vehicle",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It does not show make, model or written-off status, and covers only vehicles registered in NSW. The other states and territories run their own checks, which were not opened for this edition."
+    },
+    {
+      "id": "amsa-list-of-registered-ships",
+      "name": "List of registered ships",
+      "custodian": "Australian Maritime Safety Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.amsa.gov.au/vessels-operators/ship-registration/list-registered-ships",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Ships on the Australian shipping registers: name, official number, IMO number, length, year of completion and home port.",
+      "publisher_type": "regulator",
+      "classes": [
+        "other"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per ship",
+      "formats": "A downloadable list; the format is not stated",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Ownership is not in the list. The page says it is in a certified extract of the Register. The copy read was last updated 15 December 2025."
+    },
+    {
+      "id": "rea-reaxml",
+      "name": "REAXML",
+      "custodian": "REA Group",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://reaxml.realestate.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The XML format that estate agents' software uses to send property listings to realestate.com.au and other portals. The address serves its document type definition, propertyList.dtd.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "The file was last modified on 11 December 2026",
+      "cadence": "unstated",
+      "grain": "Per listing; a format, not data",
+      "formats": "DTD",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The address is a bare file listing with no documentation. What the format is for is from general knowledge."
+    },
+    {
+      "id": "lixi-standards",
+      "name": "LIXI standards",
+      "custodian": "LIXI Limited",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://lixi.org.au/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "Data messaging standards for Australian lending, from loan lodgement through settlement to discharge, written by a member-based non-profit.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "By release",
+      "cadence": "unstated",
+      "grain": "Per message; a standard, not data",
+      "formats": "Message schemas",
+      "licence": "Members and licensees",
+      "status": "not-open",
+      "note": "The page read does not set out access rules. That the standards are licensed, and that property valuations ordered by lenders travel in these messages, are from general knowledge."
+    }
+  ]
+}

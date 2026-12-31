@@ -1,0 +1,208 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "publisher_type": {
+    "id": "industry",
+    "name": "Industry & operators"
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "rea-reaxml",
+      "name": "REAXML",
+      "custodian": "REA Group",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://reaxml.realestate.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The XML format that estate agents' software uses to send property listings to realestate.com.au and other portals. The address serves its document type definition, propertyList.dtd.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "The file was last modified on 11 December 2026",
+      "cadence": "unstated",
+      "grain": "Per listing; a format, not data",
+      "formats": "DTD",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The address is a bare file listing with no documentation. What the format is for is from general knowledge."
+    },
+    {
+      "id": "lixi-standards",
+      "name": "LIXI standards",
+      "custodian": "LIXI Limited",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://lixi.org.au/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "Data messaging standards for Australian lending, from loan lodgement through settlement to discharge, written by a member-based non-profit.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "By release",
+      "cadence": "unstated",
+      "grain": "Per message; a standard, not data",
+      "formats": "Message schemas",
+      "licence": "Members and licensees",
+      "status": "not-open",
+      "note": "The page read does not set out access rules. That the standards are licensed, and that property valuations ordered by lenders travel in these messages, are from general knowledge."
+    },
+    {
+      "id": "fcai-vfacts",
+      "name": "VFACTS",
+      "custodian": "Federal Chamber of Automotive Industries",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.fcai.com.au/get-vfacts/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "The industry's record of new vehicle sales since 1991, covering about 98 per cent of car, commercial vehicle and motorcycle brands, with breakdowns by model, state, fuel type and buyer type.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated on the page",
+      "cadence": "unstated",
+      "grain": "Per model; some reports to the VIN",
+      "formats": "Excel or CSV reports to order",
+      "licence": "Paid, one-off or by subscription",
+      "status": "not-open",
+      "note": "A sample report is free. Prices are not listed."
+    },
+    {
+      "id": "cotality-home-value-index",
+      "name": "Cotality Home Value Index",
+      "custodian": "Cotality (RP Data Pty Ltd)",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.cotality.com/au/our-data/indices",
+      "access": [
+        "Report",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Monthly and daily indexes of home values, from a private database of Australian property sales and attributes. The page carries index values and a daily back series.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Daily and monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Capital city and region for the index",
+      "formats": "Web table, Excel back series",
+      "licence": "Publisher's terms and disclaimers",
+      "status": "not-open",
+      "note": "Formerly CoreLogic; the old address redirects here. The page does not say which items are free, and its tables were empty for the reader. That the records behind the index are sold is from general knowledge. PropTrack and Domain publish rival indexes and were not opened."
+    },
+    {
+      "id": "redbook",
+      "name": "RedBook",
+      "custodian": "Automotive Data Services Pty Ltd",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.redbook.com.au/",
+      "access": [
+        "Search",
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Prices, valuations, identification and specifications for vehicles. Model research is free to browse; valuation reports and the pricing and identification data sold to business are paid.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per model variant",
+      "formats": "Web lookup; licensed data services",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "No open source of used vehicle prices was found for this edition."
+    },
+    {
+      "id": "ica-historical-catastrophes",
+      "name": "ICA Data Hub: catastrophes",
+      "custodian": "Insurance Council of Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://insurancecouncil.com.au/industry-members/data-hub/",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Natural hazard catastrophes across Australia back to 1967. Recent events show the number of claims, claims incurred, the amount outstanding and the share closed.",
+      "publisher_type": "industry",
+      "classes": [
+        "all"
+      ],
+      "updates": "No schedule given; figures were as at November 2026",
+      "cadence": "unstated",
+      "grain": "Per event",
+      "formats": "XLSX list of normalised catastrophe losses, PDF reports",
+      "licence": "No commercial use; non-commercial extracts must credit the ICA",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ancap-safety-ratings",
+      "name": "ANCAP safety ratings",
+      "custodian": "ANCAP Safety",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.ancap.com.au/safety-ratings",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Safety ratings for vehicles, searchable by brand, sorted by the year of the rating.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As vehicles are rated",
+      "cadence": "unstated",
+      "grain": "Per model",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The search returned an error to the reader, so no ratings were seen."
+    }
+  ]
+}

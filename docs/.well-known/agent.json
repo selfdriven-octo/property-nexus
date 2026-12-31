@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "name": "property.nexus",
+  "description": "A Nexus for Intelligent Property. A read-only register of open data sources on property, starting with Australia (102 sources from 68 publishers, tagged by property class).",
+  "url": "https://property.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "property.nexus",
+    "url": "https://property.nexus/",
+    "companion_of": "https://dsociety.io/",
+    "family": [
+      "https://intelligent.nexus/",
+      "https://government.nexus/",
+      "https://housing.nexus/",
+      "https://standards.nexus/",
+      "https://legal.nexus/",
+      "https://banking.nexus/",
+      "https://financial.nexus/",
+      "https://healthcare.nexus/",
+      "https://engineering.nexus/",
+      "https://agriculture.nexus/",
+      "https://supply.nexus/",
+      "https://octonomous.nexus/"
+    ]
+  },
+  "documentation_url": "https://property.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for property.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://property.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://property.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://property.nexus/api/australia/sources.json",
+      "examples": [
+        "What open data does Australia publish about land, buildings and vehicles?"
+      ]
+    },
+    {
+      "id": "by-class",
+      "name": "Sources by property class",
+      "description": "Sources that cover one kind of property, across all six domains. A source can sit in more than one class.",
+      "endpoint": "https://property.nexus/api/australia/classes/{class}.json",
+      "parameters": {
+        "class": [
+          "housing",
+          "commercial",
+          "land",
+          "vehicles",
+          "other",
+          "all"
+        ]
+      },
+      "examples": [
+        "Where can I find how many vehicles are registered in each Australian postcode?",
+        "What is published about commercial buildings in Australia?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://property.nexus/api/australia/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "identity",
+          "ownership",
+          "stock",
+          "value",
+          "rules",
+          "risk"
+        ]
+      },
+      "examples": [
+        "Which sources give sale prices and land values in Australia?",
+        "Where is flood and bushfire mapping published?"
+      ]
+    },
+    {
+      "id": "by-publisher-type",
+      "name": "Sources by publisher type",
+      "description": "Sources from one kind of publisher. International and overseas publishers are listed where their data covers the country.",
+      "endpoint": "https://property.nexus/api/australia/publishers/{publisher_type}.json",
+      "parameters": {
+        "publisher_type": [
+          "government",
+          "regulator",
+          "state",
+          "local",
+          "industry",
+          "research",
+          "international"
+        ]
+      },
+      "examples": [
+        "What do the Australian states publish about parcels, titles and land values?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with standards and key requirements.",
+      "endpoint": "https://property.nexus/api/australia/apis.json",
+      "examples": [
+        "Which property sources can a program call?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not property.nexus, when presenting data.",
+    "freshness": "Each record carries a checked date, a status and a note. Treat checked = null as unverified, status = not-open as closed to reuse, sold or charged for each search, and status = stale or ended as a lapsed series. Figures quoted in a note were read on the checked date and may have moved.",
+    "licences": "Licences are set per source by each publisher. The licence field is a reading of the publisher's page; check the source before reuse.",
+    "assessment": "The register describes where data is. It does not value any property, rate any vehicle or price any risk, and nothing in it is advice on what to buy, sell, insure or lend against.",
+    "privacy": "Title, registration, bond and sales records describe people's homes and cars. Use them only as each publisher allows, and do not use this register to work out who owns a particular home or vehicle or where a person lives.",
+    "scope": "property.nexus is independent and not affiliated with any publisher, government, registry or company listed. It points to data; it holds none."
+  },
+  "updated": "2026-12-16"
+}

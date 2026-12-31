@@ -1,0 +1,62 @@
+# property.nexus
+
+> A Nexus for Intelligent Property. An independent, read-only register of open data sources on property: land, housing, commercial buildings, motor vehicles and other things people own. Six domains: identifiers, ownership, stock, value, rules and risk. First edition: Australia, 102 sources, compiled 2026-12-16.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Each source carries a "classes" list (housing, commercial, land, vehicles, other, all); filter on it to follow one kind of property. Records with "status": "not-open" describe data that is closed to reuse, sold, or charged for each search; "stale" or "ended" describe series that have lapsed. Records with "checked": null are unverified. Read each record's "note": some descriptions rest on a stored copy of the page or on general knowledge. Licences vary per source. The register describes where data is. It does not value any property, rate any vehicle or price any risk. Many of these records describe people's homes and cars: do not use the register to find out who owns a particular home or vehicle.
+
+## Machine interface
+
+- [API index](https://property.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://property.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All Australian sources](https://property.nexus/api/australia/sources.json)
+- [Australian sources with an API](https://property.nexus/api/australia/apis.json)
+
+## By property class
+
+- [Housing](https://property.nexus/api/australia/classes/housing.json): Houses, apartments and residential land: stock, sales, rents, energy ratings and the hazards they face.
+- [Commercial & industrial buildings](https://property.nexus/api/australia/classes/commercial.json): Offices, shops, warehouses and factories: floor space, energy disclosure, sales, lending and insurance.
+- [Land & parcels](https://property.nexus/api/australia/classes/land.json): Parcels, tenure, land use, statutory land values, rural land and native title.
+- [Motor vehicles](https://property.nexus/api/australia/classes/vehicles.json): Cars, motorcycles, trucks and trailers: registrations, approvals, security interests, safety ratings, recalls and theft.
+- [Vessels, aircraft & other goods](https://property.nexus/api/australia/classes/other.json): Ships, aircraft and other personal property that carries a register or a security interest.
+- [All property](https://property.nexus/api/australia/classes/all.json): Sources that cover every kind of property, such as insurance statistics, disaster records and the national balance sheet.
+
+## By domain
+
+- [Addresses, parcels & identifiers](https://property.nexus/api/australia/domains/identity.json): An address has an open national file. A parcel does not: each state keeps its own cadastre. NSW, Victoria and Queensland publish theirs openly and Western Australia sells its own. The national layer of building outlines is sold as well, and the open ones come from volunteers and from machines reading imagery. A vehicle is known by its VIN, held in a national exchange the public cannot see.
+- [Titles, owners & interests](https://property.nexus/api/australia/domains/ownership.json): Who owns a piece of land is on a title register in each state, searched one title at a time. Around the registers sit open counts of foreign holdings, Commonwealth land and native title. For vehicles and other goods one national register shows who has a claim, at $2 a search. No public source shows who owns a vehicle; the aircraft register does name the holder of each registration.
+- [Stock & characteristics](https://property.nexus/api/australia/domains/stock.json): Dwellings are counted at each Census and approvals each month, but the quarterly estimate of dwelling stock stopped in 2022 and the national model of buildings was retired in 2025. Vehicles are counted once a year, down to postcode, make and model. Commercial buildings are seen mostly through their energy ratings.
+- [Sales, values & rents](https://property.nexus/api/australia/domains/value.json): The ABS gives the value of dwellings by state. Below that it depends on the state: NSW publishes every land value and every sale, Victoria and South Australia publish suburb medians, Queensland offers a lookup. Rents come from the bond authorities. Nothing open was found on prices for commercial property or used vehicles.
+- [Planning, approvals & standards](https://property.nexus/api/australia/domains/rules.json): What may be built is set by state planning schemes and decided mostly by councils. Victoria publishes its zones and permits, NSW and South Australia run state portals, and one charity gathers council applications from across the country. For vehicles the rules are national: the design rules and a new efficiency standard.
+- [Hazard, safety & loss](https://property.nexus/api/australia/domains/risk.json): Bushfire prone land is mapped and open in the two states checked. Flood is a patchwork of studies and council maps. Losses are counted by insurers, by police and by road agencies, each for its own purpose. The national tools that joined hazards to buildings have been retired or moved, and the monitor of home insurance prices has finished.
+
+## By publisher type
+
+- [National government](https://property.nexus/api/australia/publishers/government.json)
+- [Regulators](https://property.nexus/api/australia/publishers/regulator.json)
+- [States & territories](https://property.nexus/api/australia/publishers/state.json)
+- [Local councils](https://property.nexus/api/australia/publishers/local.json)
+- [Industry & operators](https://property.nexus/api/australia/publishers/industry.json)
+- [Research & open projects](https://property.nexus/api/australia/publishers/research.json)
+- [International & overseas](https://property.nexus/api/australia/publishers/international.json)
+
+## For people
+
+- [Home: all editions](https://property.nexus/)
+- [Australia edition](https://property.nexus/australia/)
+- [Agent interface guide](https://property.nexus/agents/)
+
+## Related
+
+- [dSociety.io](https://dsociety.io/)
+- [intelligent.nexus](https://intelligent.nexus/)
+- [government.nexus](https://government.nexus/)
+- [housing.nexus](https://housing.nexus/)
+- [standards.nexus](https://standards.nexus/)
+- [legal.nexus](https://legal.nexus/)
+- [banking.nexus](https://banking.nexus/)
+- [financial.nexus](https://financial.nexus/)
+- [healthcare.nexus](https://healthcare.nexus/)
+- [engineering.nexus](https://engineering.nexus/)
+- [agriculture.nexus](https://agriculture.nexus/)
+- [supply.nexus](https://supply.nexus/)
+- [octonomous.nexus](https://octonomous.nexus/)

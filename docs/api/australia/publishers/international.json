@@ -1,0 +1,160 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "publisher_type": {
+    "id": "international",
+    "name": "International & overseas"
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.openstreetmap.org/copyright",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A map of the world drawn by volunteers, with building outlines, addresses and land use wherever contributors have added them.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per mapped feature",
+      "formats": "Planet and regional extracts; editing and query APIs",
+      "licence": "ODbL",
+      "status": null,
+      "note": "The page read is the licence page, which credits Geoscape administrative boundaries among its Australian sources. Formats are from general knowledge, and coverage of buildings in Australia varies from suburb to suburb."
+    },
+    {
+      "id": "overture-buildings",
+      "name": "Overture Maps: buildings",
+      "custodian": "Overture Maps Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://docs.overturemaps.org/guides/buildings/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GERS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Building outlines for the whole world, about 2.5 billion, merged from OpenStreetMap, Esri Community Maps, Microsoft, Google Open Buildings and others, with a height where one is known and a stable identifier for each building.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "grain": "Per building",
+      "formats": "Cloud files on Amazon S3 and Azure Blob Storage",
+      "licence": "ODbL",
+      "status": null,
+      "note": "The latest release listed was 2026-11-18.0."
+    },
+    {
+      "id": "microsoft-australia-building-footprints",
+      "name": "Australia Building Footprints",
+      "custodian": "Microsoft",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://github.com/microsoft/AustraliaBuildingFootprints",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "About 11.3 million building outlines traced by machine from satellite imagery of Australia.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "One release; the file is dated June 2020",
+      "cadence": "less-often",
+      "grain": "Per building outline",
+      "formats": "GeoJSON, 845 MB zipped",
+      "licence": "ODbL",
+      "status": "stale",
+      "note": "The imagery is estimated at 2013 to 2018, mostly 2018, so buildings added since are missing."
+    },
+    {
+      "id": "nhtsa-vpic",
+      "name": "vPIC vehicle API",
+      "custodian": "US National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://vpic.nhtsa.dot.gov/api/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Decodes a vehicle identification number into make, model, year and build details, and lists manufacturers and world manufacturer identifier codes.",
+      "publisher_type": "international",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per VIN",
+      "formats": "JSON, XML, CSV; a standalone database download",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page mentions no key. It is built from what manufacturers report to the US regulator, so a vehicle made only for the Australian market may decode in part or not at all; that caveat is from general knowledge."
+    },
+    {
+      "id": "bis-property-prices",
+      "name": "BIS property price statistics",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://data.bis.org/topics/RPP",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Residential property price series for about 60 economies, with a companion dataset on commercial property prices.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "grain": "National; some regional and property-type series",
+      "formats": "Bulk downloads, API",
+      "licence": "BIS terms of permitted use",
+      "status": null,
+      "note": "Last released 26 November 2026. The page does not name Australia; that it is covered is from general knowledge."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+title: "property.nexus"
+description: "A Nexus for Intelligent Property. A register of the open data on land, housing, commercial buildings and motor vehicles that already exists, starting with Australia."
+baseurl: ""
+url: "https://property.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

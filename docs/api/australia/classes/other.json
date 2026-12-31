@@ -1,0 +1,125 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "class": {
+    "id": "other",
+    "name": "Vessels, aircraft & other goods",
+    "about": "Ships, aircraft and other personal property that carries a register or a security interest."
+  },
+  "count": 4,
+  "sources": [
+    {
+      "id": "amsa-list-of-registered-ships",
+      "name": "List of registered ships",
+      "custodian": "Australian Maritime Safety Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.amsa.gov.au/vessels-operators/ship-registration/list-registered-ships",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Ships on the Australian shipping registers: name, official number, IMO number, length, year of completion and home port.",
+      "publisher_type": "regulator",
+      "classes": [
+        "other"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per ship",
+      "formats": "A downloadable list; the format is not stated",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Ownership is not in the list. The page says it is in a certified extract of the Register. The copy read was last updated 15 December 2025."
+    },
+    {
+      "id": "afsa-ppsr",
+      "name": "Personal Property Securities Register",
+      "custodian": "Australian Financial Security Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.ppsr.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national noticeboard of security interests in personal property. A search shows whether a car, a boat or other goods are recorded as security for a debt. A car search can also show whether it is recorded as stolen or written off.",
+      "publisher_type": "regulator",
+      "classes": [
+        "vehicles",
+        "other"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per item by serial number, or per grantor",
+      "formats": "Web search; a business-to-government channel for high volumes",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "A search costs $2. The register shows claims over property, not who owns it."
+    },
+    {
+      "id": "afsa-ppsr-statistics",
+      "name": "PPSR quarterly statistics",
+      "custodian": "Australian Financial Security Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.afsa.gov.au/about-us/statistics-and-insights/headline-statistics/ppsr-quarterly-statistics",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Counts of searches and registrations on the register each quarter, by search type, user type and class of collateral.",
+      "publisher_type": "regulator",
+      "classes": [
+        "vehicles",
+        "other"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "National, by month",
+      "formats": "CSV time series, web tables and charts",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The September quarter 2026 shows 3.58 million searches. AFSA reports 10.7 million active registrations at 30 June 2026, and in 2025 motor vehicle searches by serial number were about 56 per cent of all searches."
+    },
+    {
+      "id": "casa-aircraft-register",
+      "name": "Aircraft register",
+      "custodian": "Civil Aviation Safety Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.casa.gov.au/search-centre/aircraft-register",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Australia's civil aircraft register. An entry names the registration holder and the registered operator of the aircraft.",
+      "publisher_type": "regulator",
+      "classes": [
+        "other"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per aircraft",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The reader was shown one register entry, updated 3 October 2025, and not the search page. Two addresses for downloadable register files would not open."
+    }
+  ]
+}

@@ -1,0 +1,1502 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "class": {
+    "id": "commercial",
+    "name": "Commercial & industrial buildings",
+    "about": "Offices, shops, warehouses and factories: floor space, energy disclosure, sales, lending and insurance."
+  },
+  "count": 51,
+  "sources": [
+    {
+      "id": "geoscape-g-naf",
+      "name": "Geocoded National Address File (G-NAF)",
+      "custodian": "Geoscape Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "About 15.7 million Australian addresses, each with a latitude and longitude, built by Geoscape Australia and published on data.gov.au by the Department of Industry, Science and Resources.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Per address",
+      "formats": "Multi-table text files (about 5 GB unpacked); a single-table G-NAF Core",
+      "licence": "CC BY 4.0 with one added restriction, on use for sending mail",
+      "status": null,
+      "note": "The copy of the page read showed the February 2025 release. Check the page for the current quarter."
+    },
+    {
+      "id": "geoscape-buildings",
+      "name": "Geoscape Buildings",
+      "custodian": "Geoscape Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://geoscape.com.au/data/buildings/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "A national layer of building outlines linked to G-NAF addresses, with optional packs for floor height, roof condition, solar panels and swimming pools. The page sends buyers to a sales team.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated; maintained from satellite and aerial imagery",
+      "cadence": "unstated",
+      "grain": "Per building",
+      "formats": "Licensed data delivery",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "Geoscape is a company owned by the Australian, state and territory governments, from general knowledge. It gives addresses away and sells buildings."
+    },
+    {
+      "id": "abs-mesh-blocks",
+      "name": "ASGS Mesh Blocks",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs-edition-3/jul2021-jun2026/main-structure-and-greater-capital-city-statistical-areas/mesh-blocks",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The smallest areas in the national statistical geography, each given one main land use: residential, commercial, industrial, parkland, education, hospital or medical, transport, primary production, water or other. Edition 3 has 368,286.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Every five years, with the Census",
+      "cadence": "less-often",
+      "grain": "Per Mesh Block, about 30 to 60 dwellings",
+      "formats": "Digital boundary files and allocation tables",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "This page describes Edition 3, for July 2021 to June 2026. Edition 4, for July 2026 to June 2031, was first released on 22 July 2026 and has its own pages."
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "custodian": "OpenStreetMap Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.openstreetmap.org/copyright",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A map of the world drawn by volunteers, with building outlines, addresses and land use wherever contributors have added them.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per mapped feature",
+      "formats": "Planet and regional extracts; editing and query APIs",
+      "licence": "ODbL",
+      "status": null,
+      "note": "The page read is the licence page, which credits Geoscape administrative boundaries among its Australian sources. Formats are from general knowledge, and coverage of buildings in Australia varies from suburb to suburb."
+    },
+    {
+      "id": "overture-buildings",
+      "name": "Overture Maps: buildings",
+      "custodian": "Overture Maps Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://docs.overturemaps.org/guides/buildings/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GERS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Building outlines for the whole world, about 2.5 billion, merged from OpenStreetMap, Esri Community Maps, Microsoft, Google Open Buildings and others, with a height where one is known and a stable identifier for each building.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "grain": "Per building",
+      "formats": "Cloud files on Amazon S3 and Azure Blob Storage",
+      "licence": "ODbL",
+      "status": null,
+      "note": "The latest release listed was 2026-11-18.0."
+    },
+    {
+      "id": "microsoft-australia-building-footprints",
+      "name": "Australia Building Footprints",
+      "custodian": "Microsoft",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://github.com/microsoft/AustraliaBuildingFootprints",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "About 11.3 million building outlines traced by machine from satellite imagery of Australia.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "One release; the file is dated June 2020",
+      "cadence": "less-often",
+      "grain": "Per building outline",
+      "formats": "GeoJSON, 845 MB zipped",
+      "licence": "ODbL",
+      "status": "stale",
+      "note": "The imagery is estimated at 2013 to 2018, mostly 2018, so buildings added since are missing."
+    },
+    {
+      "id": "vic-vicmap-property",
+      "name": "Vicmap Property",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "identity",
+      "url": "https://www.land.vic.gov.au/maps-and-spatial/spatial-data/vicmap-catalogue/vicmap-property",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Victoria's map base of land parcels and properties, with standard parcel identifiers, council property numbers, proposed parcels, easements and a marker of freehold or Crown land.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per parcel and per property",
+      "formats": "Data.Vic downloads; Vicmap as a Service on ArcGIS Online",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "rea-reaxml",
+      "name": "REAXML",
+      "custodian": "REA Group",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://reaxml.realestate.com.au/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The XML format that estate agents' software uses to send property listings to realestate.com.au and other portals. The address serves its document type definition, propertyList.dtd.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "The file was last modified on 11 December 2026",
+      "cadence": "unstated",
+      "grain": "Per listing; a format, not data",
+      "formats": "DTD",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The address is a bare file listing with no documentation. What the format is for is from general knowledge."
+    },
+    {
+      "id": "lixi-standards",
+      "name": "LIXI standards",
+      "custodian": "LIXI Limited",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://lixi.org.au/",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "Data messaging standards for Australian lending, from loan lodgement through settlement to discharge, written by a member-based non-profit.",
+      "publisher_type": "industry",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "By release",
+      "cadence": "unstated",
+      "grain": "Per message; a standard, not data",
+      "formats": "Message schemas",
+      "licence": "Members and licensees",
+      "status": "not-open",
+      "note": "The page read does not set out access rules. That the standards are licensed, and that property valuations ordered by lenders travel in these messages, are from general knowledge."
+    },
+    {
+      "id": "ato-register-of-foreign-ownership",
+      "name": "Register of Foreign Ownership of Australian Assets",
+      "custodian": "Australian Taxation Office",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://www.ato.gov.au/individuals-and-families/investments-and-assets/foreign-resident-investments/foreign-investment-in-australia/register-of-foreign-ownership-of-australian-assets/register-of-foreign-ownership-of-australian-assets-reports",
+      "access": [
+        "Report",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Yearly statistics on land and other assets registered as held by foreign persons. The register began on 1 July 2023 and took in the earlier registers of residential land, agricultural land and water.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Annual, as at 30 June",
+      "cadence": "annual",
+      "grain": "National and state totals",
+      "formats": "Web report; data files on data.gov.au",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The 2024–25 report was published in March 2026. The ATO says the residential figures are registrations since 1 July 2016 and not a full stocktake, and that there is no national figure for all commercial land to set its numbers against."
+    },
+    {
+      "id": "treasury-foreign-investment-reports",
+      "name": "Quarterly reports on foreign investment",
+      "custodian": "The Treasury",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://foreigninvestment.gov.au/news-and-reports/reports-and-publications",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Reports on the foreign investment proposals decided each quarter.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "National, by sector",
+      "formats": "Report documents",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The latest report listed in the copy read covered January to March 2026 and was dated 29 May 2026. The page lists the reports but not their contents; that they count residential and commercial real estate approvals is from general knowledge."
+    },
+    {
+      "id": "finance-commonwealth-owned-land",
+      "name": "Commonwealth Owned Land",
+      "custodian": "Department of Finance",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "ownership",
+      "url": "https://data.gov.au/data/dataset/commonwealth-owned-land-2025",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Land owned by non-corporate Commonwealth entities, drawn from the Australian Government Property Register as at 30 June 2025.",
+      "publisher_type": "government",
+      "classes": [
+        "land",
+        "commercial"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "Per property",
+      "formats": "CSV",
+      "licence": "CC BY 2.5 AU",
+      "status": null,
+      "note": "It leaves out land owned by corporate Commonwealth entities and Commonwealth companies, and some records are excluded. Leased office space is collected in the same register, but the page read names no public file for it."
+    },
+    {
+      "id": "nsw-land-registry-services",
+      "name": "NSW Land Registry Services",
+      "custodian": "NSW Land Registry Services",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "ownership",
+      "url": "https://www.nswlrs.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The title register for NSW: who holds each title and what is registered against it. Current and historical title records are reached through information brokers.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per title",
+      "formats": "Title searches and plan images",
+      "licence": "Fees apply; see publisher terms",
+      "status": "not-open",
+      "note": "The page names a Historical Land Records Viewer for old maps, plans and titles. That searches are charged and that a private operator runs the registry under a state concession are from general knowledge."
+    },
+    {
+      "id": "vic-landata",
+      "name": "LANDATA",
+      "custodian": "Secure Electronic Registries Victoria (SERV)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "ownership",
+      "url": "https://www.landata.online/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-16",
+      "description": "Copies of title and plan, property certificates, title history and instrument searches for Victorian land, ordered as a guest or with an account.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per title",
+      "formats": "Documents to order",
+      "licence": "Fees apply; see publisher terms",
+      "status": "not-open",
+      "note": "The page read gives no prices but links to a search fee."
+    },
+    {
+      "id": "qld-titles-queensland",
+      "name": "Titles Queensland",
+      "custodian": "Queensland Titles Registry Pty Ltd",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "ownership",
+      "url": "https://www.titlesqld.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Queensland's land titles registry. Title searches and images are ordered online, at listed prices.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per title",
+      "formats": "Documents to order",
+      "licence": "Fees apply; see publisher terms",
+      "status": "not-open",
+      "note": "The page mentions nothing free and no bulk data."
+    },
+    {
+      "id": "wa-landgate",
+      "name": "Landgate",
+      "custodian": "Landgate (Western Australian Land Information Authority)",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "ownership",
+      "url": "https://www.landgate.wa.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Western Australia's land information authority: certificates of title, property sales reports, valuations, maps and imagery.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per title or property",
+      "formats": "Documents and reports to order; licensed data",
+      "licence": "Fees and licences apply; see publisher terms",
+      "status": "not-open",
+      "note": "The page read states no prices. It links to land transaction fees and a licensing section, and its cadastre is marked Fees Apply in the state catalogue."
+    },
+    {
+      "id": "nsw-strata-search",
+      "name": "Strata Search",
+      "custodian": "NSW Government",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "ownership",
+      "url": "https://www.nsw.gov.au/housing-and-construction/strata/strata-search",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Looks up a NSW strata scheme: plan number, address, registration date, lot information and when the scheme last completed its annual reporting.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "As schemes report each year",
+      "cadence": "annual",
+      "grain": "Per strata scheme",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Meeting and managing agent details sit in Strata Hub, which needs registration. No bulk file is mentioned."
+    },
+    {
+      "id": "abs-building-activity",
+      "name": "Building Activity",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Dwellings commenced, under construction and completed, and the value of work done on new homes, alterations and non-residential building.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State; some series by capital city; building type down to the storeys of an apartment block",
+      "formats": "XLSX, XLSB, CSV, Data Explorer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "June quarter 2026 was released on 7 October 2026. September quarter is due on 13 January 2027."
+    },
+    {
+      "id": "abs-building-approvals",
+      "name": "Building Approvals",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Dwellings approved each month, and the value of residential and non-residential building approved, by type of building.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "State on the page; smaller areas in the downloads",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "October 2026 was the latest month. The reader cut the page short; that the downloads go to local government area is from general knowledge."
+    },
+    {
+      "id": "dcceew-commercial-building-disclosure",
+      "name": "Commercial Building Disclosure",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.cbd.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Energy efficiency information must be given in most cases when office space of 1,000 square metres or more is offered for sale or lease. Each disclosure rests on a Building Energy Efficiency Certificate.",
+      "publisher_type": "government",
+      "classes": [
+        "commercial"
+      ],
+      "updates": "As certificates are issued",
+      "cadence": "unstated",
+      "grain": "Per building or office space",
+      "formats": "Web register",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The home page read names a statistics page but no register. Three addresses for the register and its downloadable data would not open, so the register and the department's role are from general knowledge."
+    },
+    {
+      "id": "nabers-rating-register",
+      "name": "NABERS rating register",
+      "custodian": "NABERS",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://www.nabers.gov.au/ratings/find-a-current-rating",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Current public ratings of buildings: star ratings, expiry dates, energy and water use, indoor environment scores and recycling rates. The whole list can be downloaded, and an API is offered.",
+      "publisher_type": "government",
+      "classes": [
+        "commercial"
+      ],
+      "updates": "As ratings are certified",
+      "cadence": "unstated",
+      "grain": "Per rated building",
+      "formats": "Web search, full download, API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "NABERS is run by the NSW Government on behalf of all Australian governments, from general knowledge."
+    },
+    {
+      "id": "cer-small-scale-postcode-data",
+      "name": "Small-scale installation postcode data",
+      "custodian": "Clean Energy Regulator",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://cer.gov.au/markets/reports-and-data/small-scale-installation-postcode-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Rooftop solar and other small generators, solar water heaters, air source heat pumps and batteries installed in each postcode, with their capacity.",
+      "publisher_type": "regulator",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Postcode",
+      "formats": "XLSX, CSV",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Current to 31 October 2026 when read."
+    },
+    {
+      "id": "ga-nexis",
+      "name": "National Exposure Information System (NEXIS)",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://data.gov.au/data/dataset/e17f216e-8032-47d9-a895-afebdedf5860",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Modelled counts of residential, commercial and industrial buildings, aggregated to statistical areas. It was the national estimate of what is built where.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual until 2024",
+      "cadence": "annual",
+      "grain": "SA1 at the finest",
+      "formats": "Retired",
+      "licence": "Not specified",
+      "status": "ended",
+      "note": "Geoscience Australia decommissioned NEXIS on 17 June 2025 and retired all its products and data. The archive record names no replacement. Extracts from earlier years remain on data.gov.au through AURIN."
+    },
+    {
+      "id": "melbourne-clue",
+      "name": "Census of Land Use and Employment (CLUE)",
+      "custodian": "City of Melbourne",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "stock",
+      "url": "https://www.melbourne.vic.gov.au/census-land-use-and-employment-clue",
+      "access": [
+        "Dashboard",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A count of every building in the City of Melbourne: floor space by use, office vacancy, employment, year of construction, floors, dwellings and parking. An open dataset lists each building from 2002 to 2025.",
+      "publisher_type": "local",
+      "classes": [
+        "commercial",
+        "housing"
+      ],
+      "updates": "Yearly",
+      "cadence": "annual",
+      "grain": "Per building and per block",
+      "formats": "Interactive charts; open data with an API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The open data page loaded only in part and showed no licence."
+    },
+    {
+      "id": "apra-adi-property-exposures",
+      "name": "Quarterly ADI property exposures",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://www.apra.gov.au/quarterly-authorised-deposit-taking-institution-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "What banks and other deposit takers have lent against property: commercial property exposures from March 2004, and residential mortgages outstanding and newly approved from March 2019.",
+      "publisher_type": "regulator",
+      "classes": [
+        "commercial",
+        "housing"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Industry totals",
+      "formats": "Spreadsheets, with charts and summary tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy of the page read was old: its latest release was for September 2025."
+    },
+    {
+      "id": "nsw-bulk-land-values",
+      "name": "Bulk land value information",
+      "custodian": "NSW Valuer General",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://data.nsw.gov.au/data/dataset/327f9982-e610-4ffe-a51c-4047e97c7e7d",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "The land value of every property in NSW for up to five valuing years, free, in one file per local government area, from July 2017 onwards.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per property",
+      "formats": "Zipped CSV, one file per local government area",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Access to the files is by request, which the publisher says is to ensure the licence terms are followed. The record is kept by Property NSW for the Valuer General."
+    },
+    {
+      "id": "nsw-property-sales-information",
+      "name": "Bulk property sales information",
+      "custodian": "NSW Valuer General",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.nsw.gov.au/housing-and-construction/land-values-nsw/how-to-find-property-sales-information",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Property sales in NSW since 1990, taken from the notices of sale lodged with Land Registry Services: address, price and land area for each sale.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Ongoing; a sale usually arrives within eight weeks of settlement",
+      "cadence": "monthly-or-faster",
+      "grain": "Per sale",
+      "formats": "Bulk data files; a sales search tool",
+      "licence": "CC BY-NC-ND 4.0; commercial use needs a Property Sales Information licence",
+      "status": null,
+      "note": "Of the sources found for this edition, this is the only one that gives sale-by-sale records for free. Use is non-commercial only."
+    },
+    {
+      "id": "vic-property-sales-statistics",
+      "name": "Property sales statistics",
+      "custodian": "Valuer-General Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.land.vic.gov.au/valuations/resources-and-reports/property-sales-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Median sale prices by suburb for houses, units and vacant land each quarter, and yearly medians over ten years that also cover commercial, industrial and rural property.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Suburb",
+      "formats": "XLSX, XLS, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "June quarter 2026 was released in December 2026, about six months after the quarter closed. Individual sales are not published."
+    },
+    {
+      "id": "nsw-revenue-statistics",
+      "name": "Revenue NSW statistics",
+      "custodian": "Revenue NSW",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "value",
+      "url": "https://www.revenue.nsw.gov.au/help-centre/resources-library/statistics",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Transfer duty on property, in total and by postcode, first home buyer grants and assistance, and land tax by year from 2020 to 2025.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "land",
+        "commercial"
+      ],
+      "updates": "Varies; the postcode file is annual",
+      "cadence": "annual",
+      "grain": "Postcode for transfer duty",
+      "formats": "XLSX, dashboards",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "No figures on surcharges paid by foreign purchasers were found on the page."
+    },
+    {
+      "id": "bis-property-prices",
+      "name": "BIS property price statistics",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "value",
+      "url": "https://data.bis.org/topics/RPP",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Residential property price series for about 60 economies, with a companion dataset on commercial property prices.",
+      "publisher_type": "international",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly releases",
+      "cadence": "monthly-or-faster",
+      "grain": "National; some regional and property-type series",
+      "formats": "Bulk downloads, API",
+      "licence": "BIS terms of permitted use",
+      "status": null,
+      "note": "Last released 26 November 2026. The page does not name Australia; that it is covered is from general knowledge."
+    },
+    {
+      "id": "nsw-planning-portal-open-data",
+      "name": "NSW Planning Portal open data",
+      "custodian": "NSW Department of Planning, Housing and Infrastructure",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://www.planningportal.nsw.gov.au/opendata",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Development applications and complying development certificates lodged through the state's online planning system, with land zoning and other planning layers, as datasets and APIs.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "unstated",
+      "grain": "Per application; per zone",
+      "formats": "APIs and spatial datasets",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page gave the reader nothing and a second address would not open. Listed from general knowledge."
+    },
+    {
+      "id": "vic-vicmap-planning-zones",
+      "name": "Vicmap Planning: planning scheme zones",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://discover.data.vic.gov.au/dataset/vicmap-planning-planning-scheme-zone-polygon",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The land use zone of every piece of land under every Victorian planning scheme, such as residential, industrial or rural.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per zone polygon",
+      "formats": "SHP, GDB, TAB, DWG, DXF; WMS, WFS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "sa-plansa",
+      "name": "PlanSA",
+      "custodian": "Department for Housing and Urban Development (South Australia)",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://plan.sa.gov.au/",
+      "access": [
+        "Search",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "South Australia's planning system online: a register for tracking development applications, the Property and Planning Atlas with free zoning maps, the Planning and Design Code, and performance indicators.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Continuously",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application; per parcel on the atlas",
+      "formats": "Web register, map and online code",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-building-permit-data",
+      "name": "Building permit data",
+      "custodian": "Building and Plumbing Commission (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://www.bpc.vic.gov.au/about/data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Building permits issued in Victoria, in one file for each year from 2009, with monthly summaries.",
+      "publisher_type": "state",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Yearly permit files; the page does not list their fields",
+      "formats": "XLSB yearly files, XLSX monthly summaries",
+      "licence": "DataVic Access Policy and data.vic.gov.au terms",
+      "status": null,
+      "note": "Monthly summaries ran to October 2026. The Victorian Building Authority now trades as the Building and Plumbing Commission."
+    },
+    {
+      "id": "planningalerts-api",
+      "name": "PlanningAlerts API",
+      "custodian": "OpenAustralia Foundation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.planningalerts.org.au/api/howto",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "Planning applications gathered each day from planning authorities around Australia, searchable by location, authority, postcode or suburb. It is the one place found where council applications are collected nationally.",
+      "publisher_type": "research",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application",
+      "formats": "REST API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "A key is needed. There is a 14-day trial and a free tier for strictly non-commercial public benefit; the standard tier is $3,850 a month plus GST. Run by a charity."
+    },
+    {
+      "id": "abcb-national-construction-code",
+      "name": "National Construction Code",
+      "custodian": "Australian Building Codes Board",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://ncc.abcb.gov.au/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Australia's primary technical code for buildings, with handbooks and other guidance.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "By edition",
+      "cadence": "less-often",
+      "grain": "National",
+      "formats": "Online code and documents",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page read does not name the current edition or say whether an account is needed."
+    },
+    {
+      "id": "dcceew-australian-heritage-database",
+      "name": "Australian Heritage Database",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Places on the World, National and Commonwealth heritage lists and the former Register of the National Estate, searchable by name and location.",
+      "publisher_type": "government",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As places are listed",
+      "cadence": "unstated",
+      "grain": "Per listed place",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The search page blocks automated readers and the department's page about it would not open. Listed from general knowledge."
+    },
+    {
+      "id": "vic-heritage-database",
+      "name": "Victorian Heritage Database",
+      "custodian": "Heritage Council of Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "rules",
+      "url": "https://vhd.heritagecouncil.vic.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The Victorian Heritage Register and Heritage Inventory, local heritage overlay records from 29 planning schemes, National Trust listings and the war heritage inventory.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As places are listed",
+      "cadence": "unstated",
+      "grain": "Per listed place",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ga-australian-exposure-information-platform",
+      "name": "Australian Exposure Information Platform",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.aeip.ga.gov.au/",
+      "access": [
+        "Dashboard",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Makes a report of what is exposed in an area drawn on a map: buildings, businesses, people, public facilities, infrastructure and farm commodities. Ready reports cover local government areas and past hazard events.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Any drawn area; local government area",
+      "formats": "Report from a map; API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The platform was built on NEXIS, which was retired on 17 June 2025. The page read, a stored copy of unknown age, does not say what that means for the platform."
+    },
+    {
+      "id": "ga-flood-risk-information-portal",
+      "name": "Australian Flood Risk Information Portal",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://afrip.ga.gov.au/flood-study-web/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "A national index of flood studies and the maps that came out of them, gathered from councils and state agencies.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per flood study",
+      "formats": "Web catalogue",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The address now redirects to an item on the Digital Atlas of Australia, which loads by script and was not read. Listed from general knowledge."
+    },
+    {
+      "id": "accc-insurance-monitoring",
+      "name": "Insurance monitoring reports",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.accc.gov.au/about-us/publications/serial-publications/insurance-monitoring-reports",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Five reports on prices, costs and profits for home, contents, strata and some small business insurance, before and after the cyclone reinsurance pool began.",
+      "publisher_type": "regulator",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Yearly from December 2022 to June 2026",
+      "cadence": "annual",
+      "grain": "Not stated on the page",
+      "formats": "Reports",
+      "licence": "See publisher terms",
+      "status": "ended",
+      "note": "The fifth report is dated 25 June 2026. The ACCC's monitoring role ended on 30 June 2026."
+    },
+    {
+      "id": "arpc",
+      "name": "Australian Reinsurance Pool Corporation",
+      "custodian": "Australian Reinsurance Pool Corporation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.arpc.gov.au/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The public corporation that reinsures terrorism risk, since 2003, and cyclone risk, since 1 July 2022. Its site links to statistics, annual reports and lists of insurers.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Reports and web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The statistics page would not open, so what it holds is not described."
+    },
+    {
+      "id": "nsw-bush-fire-prone-land",
+      "name": "Bush Fire Prone Land",
+      "custodian": "NSW Rural Fire Service",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://datasets.seed.nsw.gov.au/dataset/bush-fire-prone-land",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The areas of NSW designated as bush fire prone, used to control development where the risk is higher.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As needed; last revised 13 March 2024",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Shapefile, WFS, map viewer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-designated-bushfire-prone-area",
+      "name": "Designated Bushfire Prone Area",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://discover.data.vic.gov.au/dataset/designated-bushfire-prone-area-bpa",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The areas of Victoria where new buildings, alterations and additions must meet the construction code's bushfire requirements, at a minimum of BAL 12.5.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated; last updated 30 November 2026",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "SHP, GDB, TAB, DWG, DXF; WMS, WFS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsw-flood-data-portal",
+      "name": "NSW Flood Data Portal",
+      "custodian": "NSW State Emergency Service",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://flooddata.ses.nsw.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Flood data shared mainly from the NSW Floodplain Management Program: about 1,300 flood projects from 183 organisations and 3,000 datasets, 1,300 of them public.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As projects are added",
+      "cadence": "unstated",
+      "grain": "Per flood project",
+      "formats": "Reports and spatial data",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Run with the NSW Department of Climate Change, Energy, the Environment and Water. More than half the datasets are not public."
+    },
+    {
+      "id": "qld-floodcheck",
+      "name": "FloodCheck Queensland",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://floodcheck.information.qld.gov.au/",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Historic flood information and data from the Queensland Flood Mapping Program. It shows whether a flood study exists over a property, not the property's flood risk, and sends people to their council for that.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Interactive map",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page read said FloodCheck was being replaced by a FloodCheck Information Portal."
+    },
+    {
+      "id": "brisbane-flood-awareness-map",
+      "name": "Flood Awareness Map",
+      "custodian": "Brisbane City Council",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.brisbane.qld.gov.au/community-and-safety/community-safety/disasters-and-emergencies/be-prepared/flooding-in-brisbane/flood-awareness-map",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The chance each year of flooding from river, creek and storm tide across Brisbane, and the impact of overland flow. It does not show depth or speed.",
+      "publisher_type": "local",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Interactive map",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pc-rogs-emergency-management",
+      "name": "Report on Government Services: emergency management",
+      "custodian": "Productivity Commission",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services",
+      "access": [
+        "Download",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Yearly performance figures for fire and other emergency services in each state and territory, in Part D of the report.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual, with a mid-year update",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "Data downloads",
+      "licence": "Commonwealth copyright, with attribution",
+      "status": null,
+      "note": "The 2026 report was released from 29 January 2026. The section page would not open; that it counts structure fires is from general knowledge."
+    },
+    {
+      "id": "abs-recorded-crime-victims",
+      "name": "Recorded Crime: Victims",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Victims of crime recorded by police each year, including motor vehicle theft, burglary and other theft.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The 2025 issue, released 3 September 2026, counts 66,625 motor vehicle thefts."
+    },
+    {
+      "id": "nsw-bocsar-open-datasets",
+      "name": "BOCSAR open datasets",
+      "custodian": "NSW Bureau of Crime Statistics and Research",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://bocsar.nsw.gov.au/statistics-dashboards/open-datasets.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Criminal incidents recorded by NSW Police by offence type, month by month, with tables and rankings by local government area.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Quarterly and annual",
+      "cadence": "quarterly",
+      "grain": "Local government area",
+      "formats": "XLSX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page does not list the offence categories; that they include motor vehicle theft, break and enter and malicious damage to property is from general knowledge."
+    },
+    {
+      "id": "vic-crime-statistics",
+      "name": "Crime statistics data downloads",
+      "custodian": "Crime Statistics Agency (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.crimestatistics.vic.gov.au/crime-statistics/latest-victorian-crime-data/download-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Spreadsheets of recorded offences, criminal incidents and victim reports in Victoria.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated on the page",
+      "cadence": "unstated",
+      "grain": "Not stated on the page",
+      "formats": "Excel",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The copy read was published in 2024 and does not give the period it covers."
+    }
+  ]
+}

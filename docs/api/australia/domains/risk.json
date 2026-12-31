@@ -1,0 +1,666 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "domain": {
+    "id": "risk",
+    "title": "Hazard, safety & loss"
+  },
+  "count": 23,
+  "sources": [
+    {
+      "id": "ga-australian-exposure-information-platform",
+      "name": "Australian Exposure Information Platform",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.aeip.ga.gov.au/",
+      "access": [
+        "Dashboard",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Makes a report of what is exposed in an area drawn on a map: buildings, businesses, people, public facilities, infrastructure and farm commodities. Ready reports cover local government areas and past hazard events.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Any drawn area; local government area",
+      "formats": "Report from a map; API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The platform was built on NEXIS, which was retired on 17 June 2025. The page read, a stored copy of unknown age, does not say what that means for the platform."
+    },
+    {
+      "id": "ga-flood-risk-information-portal",
+      "name": "Australian Flood Risk Information Portal",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://afrip.ga.gov.au/flood-study-web/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "A national index of flood studies and the maps that came out of them, gathered from councils and state agencies.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per flood study",
+      "formats": "Web catalogue",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The address now redirects to an item on the Digital Atlas of Australia, which loads by script and was not read. Listed from general knowledge."
+    },
+    {
+      "id": "acs-national-climate-risk-assessment",
+      "name": "National Climate Risk Assessment",
+      "custodian": "Australian Climate Service",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.acs.gov.au/pages/national-climate-risk-assessment",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The national assessment of climate risks, delivered by the Australian Climate Service to help understand the risks and decide what to act on first.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Report and web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The reader was given only the opening lines of the page. Which hazards and areas it covers could not be confirmed."
+    },
+    {
+      "id": "disasterassist-australian-disasters",
+      "name": "Australian disasters",
+      "custodian": "Department of Home Affairs",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.disasterassist.gov.au/find-a-disaster/australian-disasters",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Lists the local government areas declared for each natural disaster, so that people there can apply for recovery payments.",
+      "publisher_type": "government",
+      "classes": [
+        "all"
+      ],
+      "updates": "As disasters are declared",
+      "cadence": "unstated",
+      "grain": "Local government area, per disaster",
+      "formats": "Web table",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The table loads by script and was empty for the reader. The page was last updated 22 September 2024."
+    },
+    {
+      "id": "ica-historical-catastrophes",
+      "name": "ICA Data Hub: catastrophes",
+      "custodian": "Insurance Council of Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://insurancecouncil.com.au/industry-members/data-hub/",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Natural hazard catastrophes across Australia back to 1967. Recent events show the number of claims, claims incurred, the amount outstanding and the share closed.",
+      "publisher_type": "industry",
+      "classes": [
+        "all"
+      ],
+      "updates": "No schedule given; figures were as at November 2026",
+      "cadence": "unstated",
+      "grain": "Per event",
+      "formats": "XLSX list of normalised catastrophe losses, PDF reports",
+      "licence": "No commercial use; non-commercial extracts must credit the ICA",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "apra-general-insurance-statistics",
+      "name": "Quarterly general insurance statistics",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.apra.gov.au/quarterly-general-insurance-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Industry totals for general insurers, with statistics by class of business, which is where home, motor and commercial property insurance are told apart.",
+      "publisher_type": "regulator",
+      "classes": [
+        "all"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Industry, by class of business",
+      "formats": "Database file with a specification",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy of the page read was old, showing data to June 2024, and said institution-level statistics were on hiatus. It does not name the classes; that they include householders and motor is from general knowledge."
+    },
+    {
+      "id": "accc-insurance-monitoring",
+      "name": "Insurance monitoring reports",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.accc.gov.au/about-us/publications/serial-publications/insurance-monitoring-reports",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Five reports on prices, costs and profits for home, contents, strata and some small business insurance, before and after the cyclone reinsurance pool began.",
+      "publisher_type": "regulator",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Yearly from December 2022 to June 2026",
+      "cadence": "annual",
+      "grain": "Not stated on the page",
+      "formats": "Reports",
+      "licence": "See publisher terms",
+      "status": "ended",
+      "note": "The fifth report is dated 25 June 2026. The ACCC's monitoring role ended on 30 June 2026."
+    },
+    {
+      "id": "arpc",
+      "name": "Australian Reinsurance Pool Corporation",
+      "custodian": "Australian Reinsurance Pool Corporation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.arpc.gov.au/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The public corporation that reinsures terrorism risk, since 2003, and cyclone risk, since 1 July 2022. Its site links to statistics, annual reports and lists of insurers.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Not stated",
+      "formats": "Reports and web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The statistics page would not open, so what it holds is not described."
+    },
+    {
+      "id": "nsw-bush-fire-prone-land",
+      "name": "Bush Fire Prone Land",
+      "custodian": "NSW Rural Fire Service",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://datasets.seed.nsw.gov.au/dataset/bush-fire-prone-land",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The areas of NSW designated as bush fire prone, used to control development where the risk is higher.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As needed; last revised 13 March 2024",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Shapefile, WFS, map viewer",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-designated-bushfire-prone-area",
+      "name": "Designated Bushfire Prone Area",
+      "custodian": "Department of Transport and Planning (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://discover.data.vic.gov.au/dataset/designated-bushfire-prone-area-bpa",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The areas of Victoria where new buildings, alterations and additions must meet the construction code's bushfire requirements, at a minimum of BAL 12.5.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated; last updated 30 November 2026",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "SHP, GDB, TAB, DWG, DXF; WMS, WFS",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsw-flood-data-portal",
+      "name": "NSW Flood Data Portal",
+      "custodian": "NSW State Emergency Service",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://flooddata.ses.nsw.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Flood data shared mainly from the NSW Floodplain Management Program: about 1,300 flood projects from 183 organisations and 3,000 datasets, 1,300 of them public.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "As projects are added",
+      "cadence": "unstated",
+      "grain": "Per flood project",
+      "formats": "Reports and spatial data",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Run with the NSW Department of Climate Change, Energy, the Environment and Water. More than half the datasets are not public."
+    },
+    {
+      "id": "qld-floodcheck",
+      "name": "FloodCheck Queensland",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://floodcheck.information.qld.gov.au/",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Historic flood information and data from the Queensland Flood Mapping Program. It shows whether a flood study exists over a property, not the property's flood risk, and sends people to their council for that.",
+      "publisher_type": "state",
+      "classes": [
+        "land",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Interactive map",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page read said FloodCheck was being replaced by a FloodCheck Information Portal."
+    },
+    {
+      "id": "brisbane-flood-awareness-map",
+      "name": "Flood Awareness Map",
+      "custodian": "Brisbane City Council",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.brisbane.qld.gov.au/community-and-safety/community-safety/disasters-and-emergencies/be-prepared/flooding-in-brisbane/flood-awareness-map",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "The chance each year of flooding from river, creek and storm tide across Brisbane, and the impact of overland flow. It does not show depth or speed.",
+      "publisher_type": "local",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Mapped area",
+      "formats": "Interactive map",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pc-rogs-emergency-management",
+      "name": "Report on Government Services: emergency management",
+      "custodian": "Productivity Commission",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services",
+      "access": [
+        "Download",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Yearly performance figures for fire and other emergency services in each state and territory, in Part D of the report.",
+      "publisher_type": "government",
+      "classes": [
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual, with a mid-year update",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "Data downloads",
+      "licence": "Commonwealth copyright, with attribution",
+      "status": null,
+      "note": "The 2026 report was released from 29 January 2026. The section page would not open; that it counts structure fires is from general knowledge."
+    },
+    {
+      "id": "abs-recorded-crime-victims",
+      "name": "Recorded Crime: Victims",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Victims of crime recorded by police each year, including motor vehicle theft, burglary and other theft.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "State",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The 2025 issue, released 3 September 2026, counts 66,625 motor vehicle thefts."
+    },
+    {
+      "id": "nsw-bocsar-open-datasets",
+      "name": "BOCSAR open datasets",
+      "custodian": "NSW Bureau of Crime Statistics and Research",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://bocsar.nsw.gov.au/statistics-dashboards/open-datasets.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Criminal incidents recorded by NSW Police by offence type, month by month, with tables and rankings by local government area.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Quarterly and annual",
+      "cadence": "quarterly",
+      "grain": "Local government area",
+      "formats": "XLSX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page does not list the offence categories; that they include motor vehicle theft, break and enter and malicious damage to property is from general knowledge."
+    },
+    {
+      "id": "vic-crime-statistics",
+      "name": "Crime statistics data downloads",
+      "custodian": "Crime Statistics Agency (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.crimestatistics.vic.gov.au/crime-statistics/latest-victorian-crime-data/download-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Spreadsheets of recorded offences, criminal incidents and victim reports in Victoria.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles",
+        "housing",
+        "commercial"
+      ],
+      "updates": "Not stated on the page",
+      "cadence": "unstated",
+      "grain": "Not stated on the page",
+      "formats": "Excel",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The copy read was published in 2024 and does not give the period it covers."
+    },
+    {
+      "id": "infra-vehicle-recalls",
+      "name": "Vehicle recalls",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.vehiclerecalls.gov.au/recalls/browse-all-recalls",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Recall notices for road vehicles, each naming the supplier, the models and the years affected.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As recalls are published",
+      "cadence": "monthly-or-faster",
+      "grain": "Per recall, by model",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The copy read listed recalls dated 10 December 2025. No download or feed is mentioned, and the pages read do not name the department; that it runs the site is from general knowledge."
+    },
+    {
+      "id": "ancap-safety-ratings",
+      "name": "ANCAP safety ratings",
+      "custodian": "ANCAP Safety",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.ancap.com.au/safety-ratings",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Safety ratings for vehicles, searchable by brand, sorted by the year of the rating.",
+      "publisher_type": "industry",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "As vehicles are rated",
+      "cadence": "unstated",
+      "grain": "Per model",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The search returned an error to the reader, so no ratings were seen."
+    },
+    {
+      "id": "vic-how-safe-is-your-car",
+      "name": "How Safe Is Your Car",
+      "custodian": "Transport Accident Commission (Victoria)",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.howsafeisyourcar.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Safety ratings for new and used cars in one lookup: ANCAP ratings for new models and Used Car Safety Ratings for older ones.",
+      "publisher_type": "state",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "Per model",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page carries Transport Accident Commission and Victorian Government logos but does not say who runs it or how the used car ratings are made."
+    },
+    {
+      "id": "bitre-australian-road-deaths-database",
+      "name": "Australian Road Deaths Database",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://www.bitre.gov.au/statistics/safety/fatal_road_crash_database",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Every fatal road crash and every death: date and time, location, crash type and the vehicle types involved, with the age, gender and road user group of each person killed.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Monthly, around the 14th",
+      "cadence": "monthly-or-faster",
+      "grain": "Per fatal crash and per fatality",
+      "formats": "Downloadable tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It records deaths, not damage: a crash without a fatality is outside it. Heavy vehicle detail lags by two months."
+    },
+    {
+      "id": "infra-national-road-safety-data-hub",
+      "name": "National Road Safety Data Hub",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "risk",
+      "url": "https://datahub.roadsafety.gov.au/",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "A national hub working towards consistent road safety data, with headline counts of road deaths.",
+      "publisher_type": "government",
+      "classes": [
+        "vehicles"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "grain": "National on the page read",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "It reported 1,325 road deaths in the 12 months to June 2026. The page read is thin and names no datasets or operator; the department is given from general knowledge."
+    },
+    {
+      "id": "nsw-register-of-building-work-orders",
+      "name": "Register of building work orders",
+      "custodian": "Building Commission NSW",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "risk",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/building-commission/register-of-building-work-orders",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Prohibition orders, building work rectification orders and stop work orders in force over residential buildings in NSW.",
+      "publisher_type": "state",
+      "classes": [
+        "housing"
+      ],
+      "updates": "As orders are made",
+      "cadence": "unstated",
+      "grain": "Per order",
+      "formats": "Web register",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page read is the landing page, last modified 22 July 2025. The orders themselves were not seen."
+    }
+  ]
+}

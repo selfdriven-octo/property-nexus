@@ -1,0 +1,71 @@
+{
+  "name": "property.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-16",
+  "publisher_type": {
+    "id": "research",
+    "name": "Research & open projects"
+  },
+  "count": 2,
+  "sources": [
+    {
+      "id": "csiro-australian-housing-data",
+      "name": "Australian Housing Data",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "stock",
+      "url": "https://ahd.csiro.au/",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-16",
+      "description": "Dashboards built from NatHERS energy rating certificates for new homes: star ratings, roof, wall and floor construction, floor area and appliances.",
+      "publisher_type": "research",
+      "classes": [
+        "housing"
+      ],
+      "updates": "Monthly; about 130,000 certificates are added a year",
+      "cadence": "monthly-or-faster",
+      "grain": "State and territory on the map",
+      "formats": "Dashboards",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Over the last 12 months shown it covered 115,467 houses and 79,688 apartments. No download is mentioned."
+    },
+    {
+      "id": "planningalerts-api",
+      "name": "PlanningAlerts API",
+      "custodian": "OpenAustralia Foundation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.planningalerts.org.au/api/howto",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-16",
+      "description": "Planning applications gathered each day from planning authorities around Australia, searchable by location, authority, postcode or suburb. It is the one place found where council applications are collected nationally.",
+      "publisher_type": "research",
+      "classes": [
+        "housing",
+        "commercial",
+        "land"
+      ],
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per application",
+      "formats": "REST API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "A key is needed. There is a 14-day trial and a free tier for strictly non-commercial public benefit; the standard tier is $3,850 a month plus GST. Run by a charity."
+    }
+  ]
+}
